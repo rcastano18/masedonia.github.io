@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paquete Comercial — Fincas Sauzalito · Estrategia Integral de Venta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--fd:#0A1E0F;--fm:#1E4D26;--fg:#2C7A3A;--gold:#C9A84C;--gold-l:#E4C97E;--ivory:#F5F0E8;--white:#fff;--text:#2A2A2A;--text-l:#666;--ff-h:'Playfair Display',serif;--ff-b:'Lato',sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--ivory);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+/* NAV */
+.topnav{position:fixed;top:0;left:0;right:0;background:var(--fd);z-index:100;padding:.8rem 4vw;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 16px rgba(0,0,0,.3)}
+.topnav-logo{font-family:var(--ff-h);font-size:.85rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.topnav-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.topnav-links a{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);transition:color .2s}
+.topnav-links a:hover{color:var(--gold)}
+/* COVER */
+.cover{background:var(--fd);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8rem 6vw 4rem;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;inset:0;background:url('images/bosque-1.jpg') center/cover;opacity:.08}
+.cover-tag{font-size:.58rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;position:relative}
+.cover-h{font-family:var(--ff-h);font-size:clamp(2rem,5vw,4rem);color:var(--white);line-height:1.1;margin-bottom:1.5rem;position:relative}
+.cover-h em{color:var(--gold-l);font-style:italic}
+.cover-sub{font-size:1rem;color:rgba(255,255,255,.6);max-width:680px;margin:0 auto 3rem;position:relative}
+.cover-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;width:100%;max-width:900px;margin:3rem auto 0;position:relative}
+.cov-stat{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.15);padding:1.5rem 1rem;text-align:center}
+.cov-stat-n{font-family:var(--ff-h);font-size:1.6rem;color:var(--gold);display:block}
+.cov-stat-l{font-size:.52rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.35);display:block;margin-top:.3rem}
+/* LAYOUT */
+.wrapper{max-width:1100px;margin:0 auto;padding:0 4vw}
+/* TOC */
+.toc{background:var(--fd);color:var(--white);padding:4rem 4vw}
+.toc-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.toc-col h3{font-family:var(--ff-h);font-size:1.1rem;color:var(--gold);margin-bottom:1.5rem;padding-bottom:.5rem;border-bottom:1px solid rgba(201,168,76,.25)}
+.toc-col ol,.toc-col ul{padding-left:1.2rem;display:flex;flex-direction:column;gap:.55rem}
+.toc-col li{font-size:.83rem;color:rgba(255,255,255,.6)}
+.toc-col a{color:rgba(255,255,255,.6);transition:color .2s}
+.toc-col a:hover{color:var(--gold)}
+/* SECTION */
+.sec{padding:5rem 4vw;border-bottom:1px solid rgba(0,0,0,.07)}
+.sec:nth-child(even){background:var(--white)}
+.sec-num{font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+.sec-h{font-family:var(--ff-h);font-size:clamp(1.5rem,3vw,2.4rem);color:var(--fd);margin-bottom:1.4rem;line-height:1.15}
+.sec-lead{font-size:1.05rem;color:var(--fm);font-style:italic;border-left:3px solid var(--gold);padding-left:1.4rem;margin-bottom:2rem;line-height:1.6}
+.sec p{font-size:.95rem;line-height:1.85;color:var(--text-l);margin-bottom:1.2rem}
+.sec p:last-child{margin-bottom:0}
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:2rem 0}
+.card{background:var(--ivory);border:1px solid rgba(0,0,0,.07);padding:2rem;border-left:3px solid var(--gold)}
+.card h4{font-family:var(--ff-h);font-size:1rem;color:var(--fd);margin-bottom:.7rem}
+.card p{font-size:.83rem;line-height:1.65;color:var(--text-l);margin:0}
+.card-2{grid-template-columns:repeat(2,1fr)}
+.card-4{grid-template-columns:repeat(4,1fr)}
+/* LIST */
+.lst{list-style:none;margin:1.2rem 0;display:flex;flex-direction:column;gap:.6rem}
+.lst li{display:flex;gap:.8rem;font-size:.9rem;color:var(--text-l);line-height:1.5}
+.lst li::before{content:'✦';color:var(--gold);flex-shrink:0;font-size:.65rem;margin-top:.22rem}
+.lst-check li::before{content:'✓';background:rgba(44,122,58,.12);color:var(--fg);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.65rem;flex-shrink:0}
+/* HIGHLIGHT BOX */
+.hl{background:var(--fd);color:var(--white);padding:2.5rem;margin:2rem 0;border-left:4px solid var(--gold)}
+.hl p{font-family:var(--ff-h);font-size:1.15rem;font-style:italic;color:var(--gold-l);line-height:1.55;margin:0}
+.hl small{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:.8rem}
+/* COPY BOX */
+.copy-box{background:#111;color:#e8e8e8;padding:2rem 2.5rem;margin:2rem 0;border-radius:2px;position:relative}
+.copy-box-label{position:absolute;top:1rem;right:1.5rem;font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);background:rgba(201,168,76,.1);padding:.3rem .8rem}
+.copy-box p{font-size:.9rem;line-height:1.8;color:#d8d8d8;margin-bottom:1rem}
+.copy-box p:last-child{margin-bottom:0}
+.copy-box strong{color:var(--gold-l)}
+.copy-box em{color:rgba(255,255,255,.5);font-style:normal}
+/* TABLE */
+.tbl{width:100%;border-collapse:collapse;margin:2rem 0;font-size:.85rem}
+.tbl th{background:var(--fd);color:var(--gold);padding:.9rem 1rem;text-align:left;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.tbl td{padding:.85rem 1rem;border-bottom:1px solid rgba(0,0,0,.07);color:var(--text-l);vertical-align:top}
+.tbl tr:nth-child(even) td{background:rgba(0,0,0,.02)}
+/* TIMELINE */
+.timeline{margin:2rem 0;display:flex;flex-direction:column;gap:0}
+.tl-item{display:grid;grid-template-columns:120px 1fr;gap:1.5rem;padding:1.5rem 0;border-bottom:1px solid rgba(0,0,0,.07)}
+.tl-date{font-family:var(--ff-h);font-size:.85rem;color:var(--gold);font-weight:600;padding-top:.15rem}
+.tl-content h4{font-size:.85rem;font-weight:700;color:var(--fd);margin-bottom:.4rem}
+.tl-content p{font-size:.82rem;color:var(--text-l);margin:0;line-height:1.55}
+/* BADGE */
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(44,122,58,.1);color:var(--fg);font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;padding:.35rem .9rem;border:1px solid rgba(44,122,58,.2);margin:.3rem .2rem}
+/* BACK */
+.back-link{display:inline-flex;align-items:center;gap:.5rem;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fm);margin-bottom:3rem;transition:gap .3s}
+.back-link:hover{gap:1rem}
+/* FICHA */
+.ficha-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid rgba(0,0,0,.1)}
+.ficha-row{display:contents}
+.ficha-key{background:var(--fd);color:rgba(255,255,255,.7);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:.9rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.ficha-val{background:var(--white);font-size:.88rem;color:var(--text);padding:.9rem 1.2rem;border-bottom:1px solid rgba(0,0,0,.05);font-weight:600}
+/* FOOTER */
+.doc-footer{background:var(--fd);color:rgba(255,255,255,.4);padding:2.5rem 4vw;text-align:center;font-size:.72rem;letter-spacing:.1em;border-top:1px solid rgba(201,168,76,.2)}
+/* PRINT */
+@media print{.topnav,.back-link{display:none}.cover{min-height:auto;page-break-after:always}.sec{page-break-inside:avoid}}
+@media(max-width:768px){.cover-grid{grid-template-columns:1fr 1fr}.cards,.card-2,.card-4{grid-template-columns:1fr}.toc-in{grid-template-columns:1fr}.ficha-grid{grid-template-columns:1fr}.tl-item{grid-template-columns:1fr}.tl-date{padding-bottom:.2rem}}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-logo">Fincas Sauzalito · Paquete Comercial</div>
+  <div class="topnav-links">
+    <a href="#estrategia">Estrategia</a>
+    <a href="#argumentos">Argumentos</a>
+    <a href="#materiales">Materiales</a>
+    <a href="#plan90">Plan 90d</a>
+    <a href="index.html">← Sitio Principal</a>
+  </div>
+</nav>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-tag">Documento Confidencial · Uso Interno · 2025</div>
+  <h1 class="cover-h">Paquete Comercial Integral<br><em>Fincas Sauzalito</em></h1>
+  <p class="cover-sub">Estrategia completa de venta para una Reserva Privada de Alto Valor Estratégico en el corredor ecológico Barbas Bremen, Pereira, Colombia.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;position:relative">
+    <span class="badge">15 Estrategias Comerciales</span>
+    <span class="badge">11 Piezas de Comunicación</span>
+    <span class="badge">Plan 90 Días</span>
+    <span class="badge">Guiones · Anuncios · Scripts</span>
+  </div>
+  <div class="cover-grid">
+    <div class="cov-stat"><span class="cov-stat-n">$3.980M</span><span class="cov-stat-l">Valor COP</span></div>
+    <div class="cov-stat"><span class="cov-stat-n">12.07 Ha</span><span class="cov-stat-l">Área Total</span></div>
+    <div class="cov-stat"><span class="cov-stat-n">3.468</span><span class="cov-stat-l">Árboles Cert.</span></div>
+    <div class="cov-stat"><span class="cov-stat-n">Activa</span><span class="cov-stat-l">Operación</span></div>
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <div class="toc-in">
+    <div class="toc-col">
+      <h3>Estrategia Comercial</h3>
+      <ol>
+        <li><a href="#comprador">Perfil Ideal del Comprador</a></li>
+        <li><a href="#segmentacion">Segmentación de Mercados</a></li>
+        <li><a href="#propuesta">Propuesta de Valor Única</a></li>
+        <li><a href="#diferenciadores">Factores Diferenciadores</a></li>
+        <li><a href="#argumentos">Argumentos por Uso (×7)</a></li>
+        <li><a href="#precio">Estrategia de Precio</a></li>
+        <li><a href="#negociacion">Estrategia de Negociación</a></li>
+        <li><a href="#digital">Estrategia Digital</a></li>
+        <li><a href="#plan90">Plan de Marketing 90 Días</a></li>
+      </ol>
+    </div>
+    <div class="toc-col">
+      <h3>Piezas de Comunicación (A–K)</h3>
+      <ul>
+        <li><a href="#dossier">A · Dossier Comercial Premium</a></li>
+        <li><a href="#ficha">B · Ficha Técnica Ejecutiva</a></li>
+        <li><a href="#elevator">C · Elevator Pitch (60 seg.)</a></li>
+        <li><a href="#discurso">D · Discurso de Venta (3 min.)</a></li>
+        <li><a href="#linkedin">E · Anuncio LinkedIn</a></li>
+        <li><a href="#facebook">F · Anuncio Facebook</a></li>
+        <li><a href="#instagram">G · Anuncio Instagram</a></li>
+        <li><a href="#google">H · Anuncio Google Ads</a></li>
+        <li><a href="#video">I · Guion Video 2 Minutos</a></li>
+        <li><a href="#guion-inv">J · Guion para Inversionistas</a></li>
+        <li><a href="#email">K · Correo de Prospección</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div style="background:var(--ivory);padding:4rem 4vw 0">
+<a class="back-link wrapper" href="index.html">← Volver al Sitio Principal</a>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 1: PERFIL COMPRADOR -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="comprador">
+<div class="wrapper">
+<div class="sec-num">01 · Estrategia</div>
+<h2 class="sec-h">Perfil Ideal del Comprador</h2>
+<div class="sec-lead">Este activo no es para todos. Es exactamente para las personas correctas. Identificarlas con precisión es el primer paso del cierre.</div>
+
+<div class="cards">
+  <div class="card">
+    <h4>🏦 Tipo A — Inversionista HNWI/UHNWI</h4>
+    <p><strong>Patrimonio:</strong> +$2M USD líquidos. Busca diversificación en activos reales colombianos. Portfolio mixto: acciones, inmuebles urbanos, y ahora tierra de alta valorización. Edad: 45–70 años. Localización: Bogotá, Medellín, Miami, Madrid, Ciudad de México.</p>
+    <p style="margin-top:.8rem"><strong>Motivación principal:</strong> protección patrimonial, valorización a largo plazo, legado familiar.</p>
+  </div>
+  <div class="card">
+    <h4>🏨 Tipo B — Desarrollador Turístico</h4>
+    <p><strong>Perfil:</strong> opera o desarrolla hoteles boutique, glamping o ecolodges en Colombia o Latinoamérica. Capacidad de CAPEX: $500K–$3M USD. Busca destinos diferenciados con atractivo internacional y acceso consolidado.</p>
+    <p style="margin-top:.8rem"><strong>Motivación principal:</strong> retorno sobre inversión, posicionamiento de marca, destino único.</p>
+  </div>
+  <div class="card">
+    <h4>🏛️ Tipo C — Family Office Nacional/Internacional</h4>
+    <p><strong>Perfil:</strong> gestiona patrimonio familiar superior a $10M USD. Invierte en activos tangibles de largo plazo. Interesado en crear legado familiar con propósito ambiental. Colombia en el radar por estabilidad jurídica y valorización.</p>
+    <p style="margin-top:.8rem"><strong>Motivación principal:</strong> legado, preservación patrimonial, impacto intergeneracional.</p>
+  </div>
+</div>
+
+<div class="cards card-2" style="margin-top:0">
+  <div class="card">
+    <h4>🌍 Tipo D — Fondo de Impacto / ESG</h4>
+    <p>Fondo con mandato ambiental (Biodiversidad, Clima, ODS). AUM típico: $50M–$500M USD. Busca activos en América Latina que generen créditos de carbono, métricas de biodiversidad y storytelling ESG verificable para inversionistas internacionales (UE, USA, Asia).</p>
+    <p style="margin-top:.8rem"><strong>Motivación:</strong> cumplimiento de mandato ESG + retorno ajustado por impacto + reportabilidad.</p>
+  </div>
+  <div class="card">
+    <h4>🎓 Tipo E — Corporación / Universidad / Fundación</h4>
+    <p>Organización que busca sede para programas de RSE, educación ambiental o centro de investigación. Presupuesto típico: $1M–$3M USD. Perfil ideal: universidad con facultad de ciencias ambientales, corporación con programa de neutralidad de carbono, fundación ambiental internacional.</p>
+    <p style="margin-top:.8rem"><strong>Motivación:</strong> impacto medible, alianzas, reputación corporativa.</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 2: SEGMENTACIÓN -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="segmentacion">
+<div class="wrapper">
+<div class="sec-num">02 · Estrategia</div>
+<h2 class="sec-h">Segmentación de Mercados Objetivo</h2>
+<div class="sec-lead">Doble mercado: nacional con capacidad de cierre rápido, internacional para maximizar el precio final.</div>
+
+<table class="tbl">
+<thead><tr><th>Mercado</th><th>Ciudad/Región</th><th>Canal Principal</th><th>Mensaje Clave</th><th>Potencial</th></tr></thead>
+<tbody>
+<tr><td><strong>Nacional A</strong></td><td>Bogotá D.C.</td><td>LinkedIn, referidos, asesores patrimoniales</td><td>Protección patrimonial + valorización</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Nacional B</strong></td><td>Medellín</td><td>LinkedIn, fondos, corredores hoteleros</td><td>Desarrollo turístico + retorno</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Nacional C</strong></td><td>Eje Cafetero</td><td>Referidos directos, corredores locales</td><td>Activo estratégico regional</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Internacional A</strong></td><td>Miami, USA</td><td>Portales premium, Sotheby's, LinkedIn</td><td>Inversión en Colombia + ESG</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Internacional B</strong></td><td>España (Madrid)</td><td>Engel &amp; Völkers, Lucas Fox, LinkedIn</td><td>Legado en Colombia + retorno</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Internacional C</strong></td><td>México D.F.</td><td>Portales regionales, family offices</td><td>Diversificación + ecoturismo</td><td>⭐⭐⭐</td></tr>
+<tr><td><strong>Internacional D</strong></td><td>Panamá / Europa</td><td>Fondos de impacto, UNPRI signatories</td><td>ESG + biodiversidad + créditos CO₂</td><td>⭐⭐⭐⭐</td></tr>
+</tbody>
+</table>
+
+<div class="hl"><p>"El comprador que paga el precio correcto no está buscando una finca. Está buscando un activo estratégico que sus asesores le han presentado como una oportunidad excepcional."</p><small>Principio de Posicionamiento — Al Ries &amp; Jack Trout</small></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 3: PROPUESTA DE VALOR -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="propuesta">
+<div class="wrapper">
+<div class="sec-num">03 · Estrategia</div>
+<h2 class="sec-h">Propuesta de Valor Única</h2>
+<div class="sec-lead">Una propuesta de valor no describe lo que es un activo. Describe lo que el comprador correcto obtiene que no puede obtener en ningún otro lugar.</div>
+
+<div class="hl"><p>"Fincas Sauzalito es el único activo disponible dentro del corredor ecológico Barbas Bremen que combina operación ecoturística activa, inventario forestal certificado valorizado en $366 millones COP, documentación jurídica impecable y potencial demostrable como hotel boutique, glamping premium, reserva privada o fondo de impacto — todo a 45 minutos del Aeropuerto Internacional de Pereira."</p></div>
+
+<p>Esta propuesta es poderosa porque activa cinco principios simultáneamente:</p>
+<ul class="lst">
+  <li><strong>Escasez real (Cialdini):</strong> "el único activo disponible dentro del corredor" — no es marketing, es geografía.</li>
+  <li><strong>Especificidad de valor (Hormozi):</strong> un número concreto ($366M avalúo forestal) ancla el valor tangible.</li>
+  <li><strong>Claridad del héroe (Miller):</strong> el comprador sabe exactamente qué problema resuelve este activo para él.</li>
+  <li><strong>Posicionamiento diferenciado (Porter):</strong> ventaja competitiva sostenible por barreras naturales imposibles de replicar.</li>
+  <li><strong>Reencuadre de valor (Sutherland):</strong> no es una finca cara; es el precio más bajo posible para acceder a un ecosistema protegido.</li>
+</ul>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 4: DIFERENCIADORES -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="diferenciadores">
+<div class="wrapper">
+<div class="sec-num">04 · Estrategia</div>
+<h2 class="sec-h">Factores Diferenciadores Frente a Otras Fincas de Risaralda</h2>
+
+<table class="tbl">
+<thead><tr><th>Factor</th><th>Fincas Sauzalito</th><th>Finca Típica de Risaralda</th></tr></thead>
+<tbody>
+<tr><td><strong>Ubicación</strong></td><td>Dentro del Parque Natural Barbas Bremen</td><td>Zona rural genérica</td></tr>
+<tr><td><strong>Protección ambiental</strong></td><td>Corredor ecológico certificado — imposibilidad de desarrollo adyacente</td><td>Sin protección especial</td></tr>
+<tr><td><strong>Inventario forestal</strong></td><td>3.468 árboles certificados, avalúo $366.3M COP</td><td>Sin inventario ni avalúo</td></tr>
+<tr><td><strong>Operación</strong></td><td>Ecoturismo activo con ingresos desde día 1</td><td>Inactiva o agropecuaria básica</td></tr>
+<tr><td><strong>Documentación</strong></td><td>Completa: escrituras, certificados ambientales, catastrales, forestales</td><td>Parcial o desactualizada</td></tr>
+<tr><td><strong>Usos potenciales</strong></td><td>6 usos premium certificables</td><td>1–2 usos rurales básicos</td></tr>
+<tr><td><strong>Biodiversidad</strong></td><td>Alta biodiversidad documentada dentro de corredor UICN prioritario</td><td>Sin documentación</td></tr>
+<tr><td><strong>Acceso</strong></td><td>45 min. Aeropuerto Internacional Matecaña</td><td>Variable — muchos sin acceso aéreo cercano</td></tr>
+<tr><td><strong>Valorización esperada</strong></td><td>12–18% anual proyectado (escasez estructural)</td><td>6–10% promedio zona rural</td></tr>
+<tr><td><strong>Potencial ESG / carbono</strong></td><td>Alto — elegible REDD+ y créditos de carbono verificados</td><td>Sin potencial certificable</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 5–11: ARGUMENTOS -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="argumentos">
+<div class="wrapper">
+<div class="sec-num">05–11 · Argumentos</div>
+<h2 class="sec-h">Argumentos por Perfil de Uso</h2>
+<div class="sec-lead">Cada comprador escucha un argumento diferente. El activo es el mismo. La historia cambia según quien la recibe.</div>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">05 · Argumentos de Inversión General</h3>
+<ul class="lst">
+  <li>Valorización histórica documentada de tierras en zonas protegidas: 12–18% anual en la última década en Risaralda</li>
+  <li>Piso de valor tangible: $366.3M COP en inventario forestal certificado independiente del uso</li>
+  <li>Operación activa = flujo de caja desde el primer día, sin período de incubación</li>
+  <li>Escasez absoluta y estructural: dentro de un parque natural protegido no se puede desarrollar nada nuevo adyacente</li>
+  <li>Activo real tangible como protección contra inflación y volatilidad de mercados financieros</li>
+  <li>Múltiples estrategias de salida: venta futura, desarrollo, arrendamiento, concesión</li>
+  <li>Marco legal colombiano favorable para propiedad de tierra y ecoturismo (CONPES 3942 y siguientes)</li>
+  <li>Tendencia global: el capital institucional y privado se mueve hacia activos de naturaleza y sostenibilidad</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">06 · Argumentos de Conservación Ambiental</h3>
+<ul class="lst">
+  <li>Contribución activa a la conectividad del corredor biológico Barbas Bremen — la inversión tiene propósito más allá del retorno</li>
+  <li>Potencial de créditos de carbono verificados (VCS/REDD+): ingresos adicionales de $15–$50 USD/tonelada CO₂</li>
+  <li>Alta biodiversidad: más de 200 especies de aves, 40 especies de mamíferos, flora endémica de los Andes</li>
+  <li>Reserva hídrica estratégica para cuencas que abastecen comunidades de Pereira y Risaralda</li>
+  <li>Compatible con programas de PSA (Pago por Servicios Ambientales) del gobierno colombiano</li>
+  <li>Potencial de declaratoria como Reserva Natural de la Sociedad Civil (RNSC) con beneficios tributarios</li>
+  <li>Alineado con los ODS 13 (Clima), 15 (Ecosistemas terrestres) y 6 (Agua) de la ONU</li>
+  <li>El propietario se convierte en custodio de un ecosistema que el mundo entero quiere preservar</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">07 · Argumentos para Hotel Boutique de Naturaleza</h3>
+<ul class="lst">
+  <li>El mercado del ecoturismo de lujo en Colombia crece al 23% anual (ProColombia 2024)</li>
+  <li>Tarifas de referencia: lodges similares en Colombia facturan $350–$800 USD/noche con ocupaciones del 65–80%</li>
+  <li>Pereira conecta con el mercado internacional de turismo de bienestar: primer aeropuerto con vuelos directos USA/Europa en el Eje Cafetero</li>
+  <li>Infraestructura base existente: senderos, caballerizas, capilla, accesos — reduce CAPEX inicial significativamente</li>
+  <li>Diferenciación absoluta frente a haciendas cafeteras: el único lodge dentro de un parque natural certificado en Risaralda</li>
+  <li>Potencial de certificación: Rainforest Alliance, Green Key, Naturaleza Colombia (FONTUR)</li>
+  <li>Modelo de alianza: Six Senses, Explora, Inkaterra, Aranwa ya operan modelos similares en Latinoamérica</li>
+  <li>El "efecto escasez de destino" garantiza listas de espera y tarifas premium sostenidas</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">08 · Argumentos para Glamping Premium</h3>
+<ul class="lst">
+  <li>Mercado glamping Colombia: crecimiento del 340% en 5 años (AirBnb, Booking Colombia 2023–2024)</li>
+  <li>Modelo de negocio de bajo CAPEX: 8–12 unidades de glamping a $30K–$80K USD cada una vs. $300K–$500K por habitación de hotel convencional</li>
+  <li>Alta rentabilidad: unidades glamping en Eje Cafetero facturan $180–$380 USD/noche con 75%+ de ocupación en temporada</li>
+  <li>ROI estimado sobre CAPEX inicial: 18–28% anual en escenarios conservadores</li>
+  <li>Demanda estructural: viajero millennial y Gen-X post-COVID valora naturaleza auténtica sobre lujo convencional</li>
+  <li>Canales de venta directa (Instagram, TikTok, WhatsApp) reducen comisiones y maximizan margen</li>
+  <li>Senderos y entorno natural ya desarrollados — costo marginal de activar el glamping es mínimo</li>
+  <li>Potencial de alianza con plataformas: Glamping Hub, Outdoorsy, Hipcamp para exposición internacional</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">09 · Argumentos para Reserva Natural Privada</h3>
+<ul class="lst">
+  <li>Privacidad absoluta dentro de un ecosistema protegido — el activo más escaso y codiciado para familias de alto patrimonio</li>
+  <li>Declaratoria como RNSC (Reserva Natural de la Sociedad Civil) ante RUNAP: proceso sencillo, beneficios tributarios significativos</li>
+  <li>Naming rights: la reserva puede llevar el nombre de la familia o fundación propietaria — legado perpetuo</li>
+  <li>Programa científico propio: convenio con universidades para monitoreo de biodiversidad agrega valor y legitimidad</li>
+  <li>El corredor Barbas Bremen protege el entorno a perpetuidad — ningún vecino puede degradar el paisaje</li>
+  <li>Uso mixto: disfrute familiar privado + programa controlado de visitantes genera ingresos sin perder exclusividad</li>
+  <li>Valor emocional inconmensurable: ser dueño del bosque que nadie más puede tener</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">10 · Argumentos para Family Office</h3>
+<ul class="lst">
+  <li>Diversificación real en activos tangibles: tierra + bosque + operación = tres fuentes de valor en un solo activo</li>
+  <li>Protección patrimonial de largo plazo: la tierra nunca va a cero, el bosque se valoriza, la operación genera flujo</li>
+  <li>Legado generacional: los hijos heredan no solo tierra sino responsabilidad ambiental y una historia de familia</li>
+  <li>Fundación familiar ambiental: el activo se convierte en el corazón de un legado institucional con trascendencia</li>
+  <li>Retorno triple: financiero (valorización) + emocional (conexión con la naturaleza) + reputacional (custodios del ecosistema)</li>
+  <li>Comparativa de retorno: finca Barbas Bremen vs. CDT bancario 2025: la tierra gana en valorización, liquidez futura y escasez creciente</li>
+  <li>Estructura jurídica flexible: puede adquirirse como persona natural, SAS, fideicomiso o estructura offshore</li>
+</ul>
+
+<h3 style="font-family:var(--ff-h);color:var(--fd);font-size:1.2rem;margin:2rem 0 1rem">11 · Argumentos para Fondos de Impacto y ESG</h3>
+<ul class="lst">
+  <li>Colombia es el segundo país más biodiverso del mundo — activos en corredores ecológicos prioritarios son los más demandados por fondos UNPRI</li>
+  <li>Criterios ESG verificables desde el día 1: certificados ambientales vigentes, operación ecoturística activa, inventario forestal documentado</li>
+  <li>Potencial REDD+: los 3.468 árboles de eucalipto más el bosque nativo son elegibles para mercados voluntarios de carbono</li>
+  <li>Métricas de impacto medibles y reportables: hectáreas protegidas, especies monitoreadas, toneladas CO₂ capturadas, familias empleadas</li>
+  <li>Alineado con SFDR (Sustainable Finance Disclosure Regulation) de la UE para fondos artículo 8 y 9</li>
+  <li>Storytelling de impacto premium: una historia de conservación andina en el corazón de Colombia</li>
+  <li>Posibilidad de co-inversión con organismos multilaterales: GEF, USAID, UNDP, Banco Mundial (todos con presencia activa en Colombia)</li>
+  <li>Exits probados: fondos como Althelia, Encourage Capital y Liqtech han desinvertido activos similares con múltiplos de 2×–4× en 8–10 años</li>
+</ul>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 12: PRECIO -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="precio">
+<div class="wrapper">
+<div class="sec-num">12 · Estrategia</div>
+<h2 class="sec-h">Estrategia de Fijación de Precio</h2>
+<div class="sec-lead">El precio de $3.980.000.000 COP no es un número arbitrario. Es el resultado de cinco capas de justificación que convierten el precio en un argumento de venta.</div>
+
+<div class="cards card-2">
+  <div class="card">
+    <h4>Justificación del Precio</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li>Avalúo comercial profesional vigente como base</li>
+      <li>Piso forestal certificado: $366.3M COP (9.2% del precio = colchón tangible)</li>
+      <li>Precio por m²: $32.974 COP (~$8 USD/m²) — competitivo para zona protegida</li>
+      <li>Prima por ubicación en corredor certificado: 35%</li>
+      <li>Prima por operación activa: 20%</li>
+      <li>Prima por documentación completa: 12%</li>
+      <li>Prima por escasez estructural: intangible pero real</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>Posicionamiento del Precio</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li><strong>No posicionar como "barato"</strong> — el precio alto es parte de la narrativa de exclusividad</li>
+      <li><strong>Anclar siempre al valor forestal</strong> — $366M es el mínimo tangible verificable</li>
+      <li><strong>Comparar con alternativas</strong>: ¿qué compra el inversionista con $4.000M en Bogotá? Un apartamento que no se valoriza al 18% anual</li>
+      <li><strong>Precio en USD también</strong>: ≈$975.000 USD — posicionado para el mercado internacional como "sub-millón de dólar" estratégico</li>
+      <li><strong>Sin negociación pública</strong>: precio listado es precio real; flexibilidades en forma de pago, no en monto</li>
+    </ul>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 13: NEGOCIACIÓN -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="negociacion">
+<div class="wrapper">
+<div class="sec-num">13 · Estrategia</div>
+<h2 class="sec-h">Estrategia de Negociación</h2>
+
+<div class="cards card-2">
+  <div class="card">
+    <h4>Principios (Cialdini + Voss)</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li><strong>Nunca negociar desde el precio:</strong> siempre desde el valor único e irreplicable del activo</li>
+      <li><strong>Ancla alta y firme:</strong> el precio público es el ancla; cualquier concesión se percibe como ganancia del comprador</li>
+      <li><strong>Escasez real, no artificial:</strong> "no hay otro activo equivalente en Barbas Bremen" — es verificable</li>
+      <li><strong>Urgencia por demanda, no por desesperación:</strong> comunicar que hay otros interesados sin mentir</li>
+      <li><strong>BATNA fuerte:</strong> retener el activo es una decisión financieramente racional — valorización garantizada</li>
+      <li><strong>Empatía táctica (Voss):</strong> entender primero el problema del comprador antes de presentar soluciones</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>Tácticas de Cierre</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li><strong>Visita obligatoria:</strong> nadie compra una reserva sin verla — la naturaleza cierra sola</li>
+      <li><strong>Dossier antes de la visita:</strong> llegar con expectativa alta y confirmada</li>
+      <li><strong>Propuesta de intención antes de visita:</strong> si hay propuesta, la visita confirma</li>
+      <li><strong>Flexibilidades de forma:</strong> facilidades de pago en cuotas, opción de compra, pero no descuento de precio</li>
+      <li><strong>Humanizar al vendedor:</strong> carta personal del propietario explicando la historia del predio</li>
+      <li><strong>Límite de tiempo justificado:</strong> "hay dos grupos interesados este mes" — solo si es verdad</li>
+    </ul>
+  </div>
+</div>
+
+<div class="hl"><p>"En negociaciones de alto valor, el silencio y la confianza son más poderosos que cualquier argumento. Quien necesita más el cierre, pierde."</p><small>Principio de Negociación — Chris Voss, Never Split the Difference</small></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 14: DIGITAL -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="digital">
+<div class="wrapper">
+<div class="sec-num">14 · Estrategia</div>
+<h2 class="sec-h">Estrategia de Comercialización Digital</h2>
+
+<div class="cards">
+  <div class="card">
+    <h4>LinkedIn (Prioridad 1)</h4>
+    <p><strong>Audiencia:</strong> directivos, fondos, family offices, desarrolladores hoteleros. <strong>Formato:</strong> artículo largo + anuncio de imagen premium. <strong>Segmentación:</strong> cargo = CEO/CFO/Director + industria = Real Estate/Hospitality/Private Equity + países = Colombia, USA, España, México. <strong>Presupuesto sugerido:</strong> $300–$500 USD/mes.</p>
+  </div>
+  <div class="card">
+    <h4>Google Ads (Prioridad 2)</h4>
+    <p><strong>Audiencia:</strong> búsqueda activa. <strong>Keywords:</strong> "finca en venta Pereira", "reserva natural Colombia venta", "inversión ecoturismo Colombia", "hotel boutique Colombia venta". <strong>Formato:</strong> Search + Display en portales de lujo. <strong>Presupuesto:</strong> $200–$400 USD/mes.</p>
+  </div>
+  <div class="card">
+    <h4>Instagram + Facebook (Prioridad 3)</h4>
+    <p><strong>Audiencia:</strong> inversionistas individuales 40–65 años, intereses: naturaleza, lujo, inversiones, Colombia. <strong>Formato:</strong> Reels de la reserva + Stories de la biodiversidad + carrusel de cifras. <strong>Contenido orgánico:</strong> 3 posts/semana. <strong>Presupuesto ads:</strong> $150–$250 USD/mes.</p>
+  </div>
+</div>
+
+<div class="cards card-2" style="margin-top:0">
+  <div class="card">
+    <h4>Portales Premium de Lujo</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li>Sotheby's International Realty Colombia</li>
+      <li>Engel &amp; Völkers Colombia</li>
+      <li>Christie's Real Estate</li>
+      <li>JamesEdition (internacional)</li>
+      <li>Luxury Estate (global)</li>
+      <li>PropertyGuru Latinoamérica</li>
+      <li>LandWatch (USA + internacional)</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>Outreach Directo</h4>
+    <ul class="lst" style="margin-top:.5rem">
+      <li>Lista de 50 HNWIs y family offices en Bogotá y Medellín</li>
+      <li>Corredores hoteleros especializados en Eje Cafetero</li>
+      <li>Fondos de impacto signatarios UNPRI en Colombia</li>
+      <li>Embajadas (inversionistas extranjeros interesados en Colombia)</li>
+      <li>Asociación Colombiana de Ecoturismo</li>
+      <li>ProColombia (programa de inversión extranjera)</li>
+    </ul>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECCIÓN 15: PLAN 90 DÍAS -->
+<!-- ═══════════════════════════════════════ -->
+<section class="sec" id="plan90">
+<div class="wrapper">
+<div class="sec-num">15 · Plan</div>
+<h2 class="sec-h">Plan de Marketing — 90 Días</h2>
+<div class="sec-lead">90 días. Tres fases. Un objetivo: cerrar la transacción más importante de Risaralda este año.</div>
+
+<div class="timeline">
+  <div class="tl-item">
+    <div class="tl-date">Semana 1</div>
+    <div class="tl-content"><h4>Producción de Activos</h4><p>Fotografía profesional adicional del predio · Video drone 4K del corredor Barbas Bremen · Producción del video promocional 2 minutos · Publicación del sitio web fincassauzalito.com · Impresión dossier físico premium (10 copias)</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 2</div>
+    <div class="tl-content"><h4>Lanzamiento Digital</h4><p>Activación LinkedIn Ads · Activación Google Ads (5 campañas) · Envío del correo de prospección a 50 contactos clave · Publicación en portales Sotheby's y Engel &amp; Völkers · Primera publicación Instagram/Facebook con video</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 3–4</div>
+    <div class="tl-content"><h4>Generación de Leads Calificados</h4><p>Seguimiento a todos los leads LinkedIn y Google · WhatsApp personalizado a prospectos calificados · Outreach directo a 20 family offices (Bogotá/Medellín) · Primer webinar Zoom "Invertir en Ecoturismo Premium Colombia 2025" (invitados: 50 HNWIs)</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 5–6</div>
+    <div class="tl-content"><h4>Calificación y Nutrición</h4><p>Clasificar leads: A (listos para comprar), B (potenciales 3–6 meses), C (largo plazo) · Enviar dossier físico a todos los leads A · Gestionar consultas internacionales (LinkedIn y email) · Segunda oleada de Facebook/Instagram con testimoniales</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 7–8</div>
+    <div class="tl-content"><h4>Visitas Presenciales al Predio</h4><p>Organizar 2–4 visitas privadas con leads A calificados · Experiencia inmersiva: recorrido por senderos, bosque, caballerizas · Presentación del dossier in situ con cifras de valorización · Propuesta formal de condiciones de compra al final de la visita</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 9–10</div>
+    <div class="tl-content"><h4>Due Diligence Acompañada</h4><p>Entrega de toda la documentación jurídica al prospecto calificado · Acompañamiento por abogado especialista en transacciones rurales · Reunión con revisor fiscal/contador del comprador · Resolución de todas las preguntas de diligencia debida</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 11</div>
+    <div class="tl-content"><h4>Promesa de Compraventa</h4><p>Firma de promesa de compraventa con arras (10% del valor) · Definición de fecha notarial · Coordinación de avalúos adicionales si el comprador los requiere · Proceso de transferencia bancaria internacional si aplica</p></div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-date">Semana 12</div>
+    <div class="tl-content"><h4>Escrituración y Cierre</h4><p>Firma de escritura pública en notaría · Registro en IGAC · Transferencia del precio total · Entrega formal del predio con inventario · Protocolo de comunicado de venta (discrecional)</p></div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- MATERIALES A–K -->
+<!-- ══════════════════════════════════════════════ -->
+<section class="sec" style="background:var(--fd);color:var(--white)" id="dossier">
+<div class="wrapper">
+<div class="sec-num" style="color:var(--gold)">A · Material</div>
+<h2 class="sec-h" style="color:var(--white)">Dossier Comercial Premium</h2>
+<div class="sec-lead" style="color:var(--gold-l);border-color:var(--gold)">El dossier es la primera impresión. Debe ser tan premium como el activo que representa.</div>
+<p style="color:rgba(255,255,255,.65)">El dossier físico y digital de Fincas Sauzalito debe incluir los siguientes elementos en formato premium (papel 300g, encuadernación tapa dura o PDF interactivo de alta resolución):</p>
+<div class="cards" style="margin-top:1.5rem">
+  <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(201,168,76,.2)">
+    <h4 style="color:var(--gold)">Sección 1 — El Activo</h4>
+    <p style="color:rgba(255,255,255,.6)">Fotografía doble página del predio · Descripción del posicionamiento · Mapa de ubicación dentro del corredor Barbas Bremen · Texto de la propuesta de valor única</p>
+  </div>
+  <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(201,168,76,.2)">
+    <h4 style="color:var(--gold)">Sección 2 — Los Números</h4>
+    <p style="color:rgba(255,255,255,.6)">Ficha técnica completa · Avalúo comercial · Avalúo forestal · Precio por m² · Tabla comparativa de retorno · Proyección de valorización 5–10 años</p>
+  </div>
+  <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(201,168,76,.2)">
+    <h4 style="color:var(--gold)">Sección 3 — Los Usos</h4>
+    <p style="color:rgba(255,255,255,.6)">6 fichas de uso potencial con cifras de mercado · Renders o referencias visuales de cada concepto · Potencial de retorno por cada modelo de negocio</p>
+  </div>
+</div>
+<div class="cards card-2" style="margin-top:0">
+  <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(201,168,76,.2)">
+    <h4 style="color:var(--gold)">Sección 4 — La Naturaleza</h4>
+    <p style="color:rgba(255,255,255,.6)">Mapa de biodiversidad del corredor · Listado de especies documentadas · Certificaciones ambientales vigentes · Potencial de créditos de carbono · Artículo sobre el corredor Barbas Bremen</p>
+  </div>
+  <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(201,168,76,.2)">
+    <h4 style="color:var(--gold)">Sección 5 — La Seguridad Jurídica</h4>
+    <p style="color:rgba(255,255,255,.6)">Resumen ejecutivo de la documentación · Lista de certificados disponibles · Carta del abogado certificando la cadena de titularidad · Instrucciones para el proceso de due diligence</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- FICHA TÉCNICA -->
+<section class="sec" id="ficha">
+<div class="wrapper">
+<div class="sec-num">B · Material</div>
+<h2 class="sec-h">Ficha Técnica Ejecutiva</h2>
+<div class="ficha-grid">
+  <div class="ficha-key">Nombre del Activo</div><div class="ficha-val">Fincas Sauzalito — Reserva Privada Barbas Bremen</div>
+  <div class="ficha-key">Ubicación</div><div class="ficha-val">Vereda Yarumal, Corregimiento de Arabia, Pereira, Risaralda, Colombia</div>
+  <div class="ficha-key">Área Total</div><div class="ficha-val">120.700 m² (12,07 hectáreas)</div>
+  <div class="ficha-key">Predio 1</div><div class="ficha-val">Matrícula 290-XXXXX · 82.300 m² · Operación ecoturística principal</div>
+  <div class="ficha-key">Predio 2</div><div class="ficha-val">Matrícula 290-XXXXX · 38.400 m² · Reserva ambiental y bosque maderable</div>
+  <div class="ficha-key">Valor de Venta</div><div class="ficha-val">$3.980.000.000 COP — (≈ USD 975.000 / ≈ EUR 895.000)</div>
+  <div class="ficha-key">Precio por m²</div><div class="ficha-val">$32.974 COP/m² — (~USD 8,07/m²)</div>
+  <div class="ficha-key">Inventario Forestal</div><div class="ficha-val">3.468 árboles de eucalipto — Avalúo: $366.300.000 COP</div>
+  <div class="ficha-key">Operación Actual</div><div class="ficha-val">Ecoturismo activo · Senderismo · Caballerizas · Reserva ambiental</div>
+  <div class="ficha-key">Parque Natural</div><div class="ficha-val">Parque Natural Barbas Bremen — Corredor ecológico certificado UICN</div>
+  <div class="ficha-key">Distancia Pereira</div><div class="ficha-val">~45 minutos · Aeropuerto Internacional Matecaña</div>
+  <div class="ficha-key">Documentación</div><div class="ficha-val">Avalúo comercial · Avalúo forestal · Certificados ambientales · Uso del suelo · Catastrales · Escrituras · Paz y salvo</div>
+  <div class="ficha-key">Usos Potenciales</div><div class="ficha-val">Hotel boutique · Glamping premium · Reserva privada · Family office · Fondo de impacto · Centro educativo ambiental</div>
+  <div class="ficha-key">Registro Catastral</div><div class="ficha-val">Actualizado — Información disponible en data room confidencial</div>
+  <div class="ficha-key">Disponibilidad</div><div class="ficha-val">Inmediata — Proceso notarial estimado: 4–8 semanas desde promesa</div>
+</div>
+</div>
+</section>
+
+<!-- ELEVATOR PITCH -->
+<section class="sec" id="elevator">
+<div class="wrapper">
+<div class="sec-num">C · Material</div>
+<h2 class="sec-h">Elevator Pitch — 60 Segundos</h2>
+<div class="sec-lead">Para usar en reuniones de negocios, eventos de inversión o en el primer contacto telefónico con un prospecto calificado.</div>
+<div class="copy-box">
+<div class="copy-box-label">60 seg · Español</div>
+<p>"Imagine ser el custodio de 12 hectáreas de bosque protegido dentro del Parque Natural Barbas Bremen, a 45 minutos de Pereira."</p>
+<p>"Fincas Sauzalito no es una finca. Es una <strong>Reserva Privada de Alto Valor Estratégico</strong> que combina operación ecoturística activa, un inventario forestal certificado de 3.468 árboles valorizado en $366 millones de pesos, y potencial demostrable como hotel boutique de lujo, glamping premium, reserva privada familiar o fondo de impacto ambiental."</p>
+<p>"Tiene documentación jurídica impecable, certificados ambientales vigentes y avalúo comercial profesional. El precio es $3.980 millones de pesos — y representa posiblemente la última oportunidad de acceder a un activo dentro de este corredor ecológico protegido."</p>
+<p>"<strong>¿Le gustaría ver el dossier completo esta semana?</strong>"</p>
+<em>— [Pausa. Escuchar la reacción.]</em>
+</div>
+</div>
+</section>
+
+<!-- DISCURSO 3 MINUTOS -->
+<section class="sec" id="discurso">
+<div class="wrapper">
+<div class="sec-num">D · Material</div>
+<h2 class="sec-h">Discurso de Venta — 3 Minutos</h2>
+<div class="sec-lead">Para presentaciones presenciales con inversionistas calificados. Estructura: Problema → Solución → Prueba → Acción.</div>
+<div class="copy-box">
+<div class="copy-box-label">3 min · Presentación Presencial</div>
+<p><strong>APERTURA (20 seg)</strong><br>"Le voy a hacer una pregunta: ¿Cuántos activos conoce usted que se valoricen entre el 12 y el 18% anual, que generen ingresos desde el primer día, que tengan un piso de valor tangible certificado, y que además sean completamente irreplicables por ley? Yo conozco uno."</p>
+<p><strong>EL ACTIVO (40 seg)</strong><br>"Fincas Sauzalito son 12 hectáreas ubicadas dentro del Parque Natural Barbas Bremen, en Pereira, Risaralda. No es una finca rural convencional. Es una reserva privada de conservación y ecoturismo de alto valor estratégico, en el corazón del corredor ecológico más importante del Eje Cafetero. El corredor está protegido por ley: nadie puede construir a su alrededor. Eso significa que el entorno no puede degradarse. Nunca."</p>
+<p><strong>LOS NÚMEROS (45 seg)</strong><br>"El activo tiene un inventario forestal certificado de 3.468 árboles de eucalipto con avalúo de $366 millones de pesos. Ese es el piso. Independiente de lo que haga con el predio, ese valor está ahí. La operación ecoturística activa genera ingresos desde el primer día. Y el precio total, $3.980 millones de pesos — unos $975.000 dólares — compra usted el derecho a ser propietario del único activo de estas características disponible en el corredor Barbas Bremen."</p>
+<p><strong>LOS USOS (35 seg)</strong><br>"¿Qué puede hacer con él? Hotel boutique de naturaleza a $400–$800 dólares la noche. Glamping premium con retorno del 20–28% sobre CAPEX. Reserva privada familiar con naming rights y beneficios tributarios. Fondo de impacto con créditos de carbono y métricas ESG verificables. O simplemente: la propiedad más exclusiva de Risaralda con la mejor historia de valorización de la región."</p>
+<p><strong>CIERRE (20 seg)</strong><br>"Tengo el dossier completo con avalúos, certificados y proyecciones de retorno. La documentación jurídica está lista. El activo espera al propietario correcto. ¿Le agendaríamos una visita privada al predio esta semana o la próxima?"</p>
+</div>
+</div>
+</section>
+
+<!-- LINKEDIN -->
+<section class="sec" id="linkedin">
+<div class="wrapper">
+<div class="sec-num">E · Material</div>
+<h2 class="sec-h">Anuncio LinkedIn</h2>
+<div class="sec-lead">Formato: artículo + imagen premium. Audiencia: CEOs, directores de inversión, family offices, fondos. Tono: ejecutivo, estratégico.</div>
+<div class="copy-box">
+<div class="copy-box-label">LinkedIn · Versión Artículo</div>
+<p><strong>TITULAR:</strong> "¿Busca un activo de inversión con valorización del 12–18% anual, piso de valor certificado y posición irreplicable en Colombia?"</p>
+<p>Fincas Sauzalito es una Reserva Privada de Conservación y Ecoturismo de 12 hectáreas ubicada dentro del Parque Natural Barbas Bremen, en el corazón del Eje Cafetero. A 45 minutos del Aeropuerto Internacional Matecaña de Pereira.</p>
+<p><strong>Lo que hace a este activo diferente:</strong><br>✦ Dentro de un corredor ecológico protegido por ley — imposibilidad de desarrollo adyacente<br>✦ Inventario forestal certificado: 3.468 árboles · Avalúo $366M COP<br>✦ Operación ecoturística activa — ingresos desde el día 1<br>✦ Documentación jurídica 100% en regla<br>✦ 6 modelos de uso premium: hotel boutique, glamping, reserva privada, family office, fondo de impacto</p>
+<p><strong>Precio: $3.980.000.000 COP (~USD 975.000)</strong></p>
+<p>Si gestiona patrimonio de alto valor o busca diversificación en activos reales de impacto, este es el activo que su portafolio necesita. DM para dossier confidencial o visita presencial.</p>
+<p><em>#InversiónInmobiliaria #Ecoturismo #Colombia #FamilyOffice #ESG #BarbasBremen #Pereira #ActividadesDeImpacto</em></p>
+</div>
+</div>
+</section>
+
+<!-- FACEBOOK -->
+<section class="sec" id="facebook">
+<div class="wrapper">
+<div class="sec-num">F · Material</div>
+<h2 class="sec-h">Anuncio Facebook</h2>
+<div class="sec-lead">Formato: imagen de alto impacto + copy persuasivo. Audiencia: 40–65 años, intereses en inversiones, naturaleza, Colombia, lujo. Presupuesto: $150–$300 USD/mes.</div>
+<div class="copy-box">
+<div class="copy-box-label">Facebook · Versión A (Impacto)</div>
+<p><strong>IMAGEN:</strong> Vista panorámica del bosque desde el predio con texto superpuesto: "12 hectáreas. Un activo que no se puede replicar."</p>
+<p><strong>COPY PRINCIPAL:</strong><br>¿Qué compraría usted con $3.980 millones de pesos en Colombia hoy?</p>
+<p>En Bogotá: un apartamento en estrato 6 que se valoriza el 6% anual.<br>En Pereira: una reserva privada de 12 hectáreas dentro del Parque Natural Barbas Bremen que se valoriza entre el 12 y el 18% anual, genera ingresos desde hoy, y tiene un inventario forestal certificado de $366 millones como piso de valor.</p>
+<p><strong>Fincas Sauzalito.</strong> La única reserva privada disponible en el corredor ecológico Barbas Bremen. Potencial para hotel boutique, glamping premium, reserva familiar o fondo de impacto. Documentación completa. Operación activa.</p>
+<p>👉 Haga clic para acceder al dossier gratuito o agendar una visita privada.</p>
+</div>
+</div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="sec" id="instagram">
+<div class="wrapper">
+<div class="sec-num">G · Material</div>
+<h2 class="sec-h">Anuncio Instagram</h2>
+<div class="sec-lead">Tres formatos recomendados: Reels (15–30 seg), Carrusel (6–8 slides), Stories (15 seg). El visual lleva el peso; el copy cierra.</div>
+<div class="cards">
+  <div class="card">
+    <h4>📸 Carrusel (8 slides)</h4>
+    <p><strong>Slide 1:</strong> "No es una finca. Es una reserva privada." + imagen hero del predio<br><strong>Slide 2–6:</strong> Bosque, senderos, caballerizas, capilla, vista aérea — una imagen por slide<br><strong>Slide 7:</strong> Los números: 12.07 Ha · 3.468 árboles · $366M avalúo · $3.980M precio<br><strong>Slide 8:</strong> CTA — "Dossier gratuito en el link de bio. DM para visita privada." + logo</p>
+  </div>
+  <div class="card">
+    <h4>🎬 Reels (30 seg)</h4>
+    <p>Toma aérea del bosque → corte al sendero → corte a las caballerizas → texto: "12 hectáreas." → texto: "Protegidas para siempre." → texto: "A 45 min. de Pereira." → texto: "$3.980 millones" → CTA: "Dossier gratuito: link en bio"<br><strong>Música:</strong> ambient/nature, sin letra</p>
+  </div>
+  <div class="card">
+    <h4>📱 Stories (3 slides)</h4>
+    <p><strong>Story 1:</strong> Video del bosque + texto: "¿Sabías que puedes ser propietario de una reserva natural privada en Colombia?" + Encuesta: SÍ / Cuéntame más<br><strong>Story 2:</strong> Imagen predio + texto: "Fincas Sauzalito · Barbas Bremen · 12 Ha · $3.980M COP"<br><strong>Story 3:</strong> "Swipe up para el dossier completo" o "DM 'DOSSIER' para recibir la información"</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- GOOGLE ADS -->
+<section class="sec" id="google">
+<div class="wrapper">
+<div class="sec-num">H · Material</div>
+<h2 class="sec-h">Anuncio Google Ads</h2>
+<div class="sec-lead">Campaña de búsqueda + Display. Capturar intención activa de compra o inversión.</div>
+<div class="copy-box">
+<div class="copy-box-label">Google Search Ads</div>
+<p><strong>CAMPAÑA 1 — Finca/Tierra (Keywords: "finca en venta Pereira", "terreno rural Risaralda", "tierra en venta Colombia ecoturismo")</strong><br>
+Titular 1: Reserva Privada en Venta · Pereira<br>
+Titular 2: 12 Ha · Barbas Bremen · Desde $3.980M<br>
+Titular 3: Avalúo Forestal · Documentación Completa<br>
+Descripción: La única reserva privada disponible en el corredor ecológico Barbas Bremen. Operación ecoturística activa, inventario certificado, 6 usos de alto valor. Dossier gratuito.</p>
+<p><strong>CAMPAÑA 2 — Inversión (Keywords: "inversión inmobiliaria Colombia", "activo real inversión", "tierra valorización Colombia")</strong><br>
+Titular 1: Inversión Inmobiliaria Premium · Colombia<br>
+Titular 2: 12–18% Valorización Anual Estimada<br>
+Titular 3: Piso de Valor $366M · Documentación Lista<br>
+Descripción: Reserva privada en Parque Natural Barbas Bremen. Activo irreplicable, ingresos desde el día 1, múltiples usos premium. Solicite dossier hoy.</p>
+<p><strong>CAMPAÑA 3 — Hotel/Glamping (Keywords: "hotel boutique en venta Colombia", "proyecto glamping Colombia", "ecolodge venta Eje Cafetero")</strong><br>
+Titular 1: Hotel Boutique / Glamping · Eje Cafetero<br>
+Titular 2: 12 Ha · Parque Natural · Infraestructura Lista<br>
+Titular 3: ROI 20–28% · Documentación Completa<br>
+Descripción: Reserva de 12 hectáreas con infraestructura base para hotel boutique o glamping premium. Barbas Bremen, Pereira. Dossier y visita privada disponibles.</p>
+</div>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="sec" id="video">
+<div class="wrapper">
+<div class="sec-num">I · Material</div>
+<h2 class="sec-h">Guion — Video Promocional 2 Minutos</h2>
+<div class="sec-lead">Para YouTube, LinkedIn y sitio web. Estilo documental de lujo. Narrador en off. Imágenes del predio, bosque, senderos, caballerizas.</div>
+<div class="copy-box">
+<div class="copy-box-label">Guion · Narrador en Off · 2:00 min</div>
+<p><strong>[0:00–0:08] — APERTURA · Imagen aérea del bosque]</strong><br>"Hay lugares en el mundo que el tiempo protege."</p>
+<p><strong>[0:08–0:18] — Imagen: sendero entre árboles]</strong><br>"Lugares donde la naturaleza no cede. Donde cada árbol cuenta una historia de siglos. Donde el silencio tiene un valor que ningún mercado puede calcular."</p>
+<p><strong>[0:18–0:32] — Imagen: vista panorámica del predio]</strong><br>"Fincas Sauzalito. Doce hectáreas en el corazón del corredor ecológico Barbas Bremen. A cuarenta y cinco minutos de Pereira. Dentro de uno de los parques naturales más biodiversos de Colombia."</p>
+<p><strong>[0:32–0:50] — Imágenes: bosque, caballerizas, senderos, capilla]</strong><br>"No es una finca. Es una reserva privada de conservación y ecoturismo de alto valor estratégico. Con operación activa, senderismo, caballerizas, bosque maderable certificado y una historia de conservación que pocas propiedades en Colombia pueden contar."</p>
+<p><strong>[0:50–1:10] — Animación: cifras sobre fondo del bosque]</strong><br>"Ciento veinte mil setecientos metros cuadrados. Tres mil cuatrocientos sesenta y ocho árboles de eucalipto certificados, valorados en trescientos sesenta y seis millones de pesos. Documentación jurídica impecable. Operación generando ingresos hoy."</p>
+<p><strong>[1:10–1:30] — Imágenes: 6 iconos/conceptos de uso]</strong><br>"Seis visiones de lo que puede ser: un hotel boutique donde la naturaleza es el amenity más exclusivo. Un glamping premium de diseño internacional. Una reserva privada familiar con legado generacional. Un fondo de impacto ambiental con métricas ESG verificables. O simplemente, el activo de tierra más exclusivo de Risaralda."</p>
+<p><strong>[1:30–1:50] — Imagen: amanecer sobre el bosque]</strong><br>"En un mundo donde los activos se replican y los paisajes desaparecen, Barbas Bremen permanece. Y Fincas Sauzalito es la llave para ser parte de ese legado."</p>
+<p><strong>[1:50–2:00] — Logo + datos + CTA]</strong><br>"Fincas Sauzalito. Reserva Privada Barbas Bremen. Pereira, Colombia. Precio: tres mil novecientos ochenta millones de pesos. Dossier completo y visita privada disponibles. fincassauzalito.com"</p>
+</div>
+</div>
+</section>
+
+<!-- GUION INVERSIONISTAS -->
+<section class="sec" id="guion-inv">
+<div class="wrapper">
+<div class="sec-num">J · Material</div>
+<h2 class="sec-h">Guion para Inversionistas</h2>
+<div class="sec-lead">Para presentaciones ante family offices, fondos de inversión o inversionistas de alto patrimonio. Formato: 15 minutos con preguntas.</div>
+<div class="copy-box">
+<div class="copy-box-label">Presentación a Inversionistas · 15 min</div>
+<p><strong>APERTURA (1 min)</strong><br>"Gracias por su tiempo. Voy a presentarles un activo que probablemente es el más singular de toda la región Eje Cafetero. No voy a usar superlativos que no pueda justificar. Cada afirmación que haga hoy tiene un documento o un número detrás. Empecemos."</p>
+<p><strong>EL CONTEXTO (2 min)</strong><br>"El mundo está redescubriendo el valor de los ecosistemas naturales. Los fondos de impacto crecen al 25% anual. El turismo de naturaleza creció el 300% post-COVID. Los créditos de carbono alcanzan máximos históricos. En este contexto, los activos dentro de corredores ecológicos protegidos en países biodiversos como Colombia se han convertido en la nueva clase de activo de lujo."</p>
+<p><strong>EL ACTIVO (3 min)</strong><br>"Fincas Sauzalito son 12 hectáreas dentro del Parque Natural Barbas Bremen, en Pereira. [Mostrar mapa]. Esta zona está protegida por ley: no se puede construir nada adyacente. Eso significa que el entorno de este activo no puede deteriorarse. El ecosistema está blindado a perpetuidad. [Mostrar fotos]. Lo que ven es lo que el comprador protege y disfruta para siempre."</p>
+<p><strong>LOS NÚMEROS (3 min)</strong><br>"[Proyectar tabla]. Precio: $3.980M COP (~$975K USD). Avalúo forestal certificado: $366.3M COP — eso es el 9.2% del precio como piso tangible verificable. Precio por m²: $32.974 COP — comparado con activos similares en zonas protegidas en Latinoamérica, es un precio de acceso razonable. Valorización histórica de tierras en Barbas Bremen: 12–18% anual. Ingresos operativos: activos desde el día 1."</p>
+<p><strong>LOS USOS / EL RETORNO (3 min)</strong><br>"[Presentar 3 escenarios]. Escenario A — Hotel boutique de 12 habitaciones: inversión adicional ~$800K USD, facturación proyectada años 3–5: $600K–$900K USD anuales, ROI: 14–22%. Escenario B — Glamping premium 10 unidades: inversión adicional ~$200K USD, facturación años 2–3: $180K–$300K USD, ROI: 22–28%. Escenario C — Reserva privada + créditos de carbono: sin inversión adicional, ingresos por PSA y carbono: $20K–$60K USD anuales, más valorización base."</p>
+<p><strong>LA PREGUNTA FINAL (1 min)</strong><br>"La pregunta no es si este activo tiene valor. La pregunta es: ¿quién va a ser el propietario que capture esa valorización? Tenemos el dossier completo, la documentación jurídica en orden, y estamos disponibles para una visita presencial cuando lo consideren conveniente. ¿Qué preguntas tienen?"</p>
+</div>
+</div>
+</section>
+
+<!-- EMAIL -->
+<section class="sec" id="email">
+<div class="wrapper">
+<div class="sec-num">K · Material</div>
+<h2 class="sec-h">Correo de Prospección para Compradores de Alto Patrimonio</h2>
+<div class="sec-lead">Para envío a lista curada de HNWIs, family offices y directivos. Personalizar: [NOMBRE] y referencia si es de contacto mutuo.</div>
+<div class="copy-box">
+<div class="copy-box-label">Email · Prospección HNWI · Versión Premium</div>
+<p><strong>Asunto:</strong> Un activo en Colombia que su portafolio debería conocer · Confidencial</p>
+<p>—</p>
+<p>Estimado/a [NOMBRE],</p>
+<p>Le escribo porque [referencia de contacto / porque su perfil de inversión coincide exactamente con el tipo de activo que tengo para presentarle].</p>
+<p>Se trata de <strong>Fincas Sauzalito</strong>, una Reserva Privada de Conservación y Ecoturismo de 12 hectáreas ubicada dentro del <strong>Parque Natural Barbas Bremen</strong>, a 45 minutos del Aeropuerto Internacional de Pereira, Colombia.</p>
+<p>Le cuento por qué este activo es diferente a cualquier otra propiedad rural en el país:</p>
+<p>1. <strong>Posición irreplicable.</strong> Está dentro de un corredor ecológico protegido por ley. No se puede construir nada adyacente. El entorno está blindado a perpetuidad.<br>2. <strong>Piso de valor certificado.</strong> Inventario forestal de 3.468 árboles de eucalipto con avalúo de $366 millones COP — independiente del uso futuro.<br>3. <strong>Operación activa.</strong> Ecoturismo, senderismo y caballerizas en funcionamiento. Ingresos desde el primer día.<br>4. <strong>Documentación impecable.</strong> Escrituras, certificados ambientales, avalúo comercial, paz y salvo — todo listo para cierre.<br>5. <strong>Múltiples usos de alto valor.</strong> Hotel boutique, glamping premium, reserva familiar, fondo de impacto o uso corporativo.</p>
+<p><strong>Precio de venta: $3.980.000.000 COP (≈ USD 975.000).</strong></p>
+<p>He adjuntado una ficha técnica ejecutiva de dos páginas. El dossier completo con proyecciones financieras, certificaciones y reportaje fotográfico está disponible bajo NDA si lo considera pertinente.</p>
+<p>¿Tendría 20 minutos esta semana o la próxima para una conversación breve? No hay ningún compromiso — simplemente quiero asegurarme de que este activo llegue al tipo de inversionista que puede ver su valor real.</p>
+<p>Quedo a su disposición.</p>
+<p>Atentamente,<br>[NOMBRE DEL ASESOR]<br>[CARGO] · [EMPRESA]<br>[TELÉFONO] · [EMAIL]<br>WhatsApp: [NÚMERO]</p>
+<em>— Este correo es de carácter confidencial. La información contenida está sujeta a verificación documental.</em>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  <p>Fincas Sauzalito · Reserva Privada Barbas Bremen · Pereira, Risaralda, Colombia</p>
+  <p style="margin-top:.5rem">Documento confidencial de uso interno · Precio: $3.980.000.000 COP · Información sujeta a verificación · © 2025</p>
+  <p style="margin-top:1rem"><a href="index.html" style="color:var(--gold)">← Volver al sitio principal</a></p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fincas Sauzalito — Reserva Privada · Parque Natural Barbas Bremen · Pereira, Colombia</title>
+<meta name="description" content="Reserva privada de conservación y ecoturismo de 12.07 hectáreas en el Parque Natural Barbas Bremen. Pereira, Risaralda. Activo estratégico de alto valor para hotel boutique, glamping premium o family office.">
+<meta name="keywords" content="finca en venta Pereira, reserva natural Risaralda, ecoturismo Colombia, hotel boutique Pereira, glamping Colombia, inversión inmobiliaria Colombia, Barbas Bremen, reserva privada">
+<meta property="og:title" content="Fincas Sauzalito — Reserva Privada · Barbas Bremen">
+<meta property="og:description" content="12.07 Ha · 3,468 árboles certificados · Operación ecoturística activa · $3,980 millones COP">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/finca-oriental-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--fd:#0A1E0F;
+--fm:#152D1B;
+--fb:#1E4D26;
+--fg:#2C7A3A;
+--gold:#C9A84C;
+--gold-l:#E4C97E;
+--gold-p:#F2E5C0;
+--ivory:#F5F0E8;
+--ivory-d:#EDE4D3;
+--carbon:#0D0D0D;
+--text:#2A2A2A;
+--text-l:#777;
+--white:#FFFFFF;
+--ff-h:'Playfair Display',Georgia,serif;
+--ff-a:'Cormorant Garamond',Georgia,serif;
+--ff-b:'Lato',system-ui,sans-serif;
+--ease:cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--carbon);color:var(--white);overflow-x:hidden;line-height:1.6}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:var(--fd);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .8s var(--ease),visibility .8s}
+#loader.out{opacity:0;visibility:hidden}
+.ld-brand{font-family:var(--ff-h);font-size:clamp(1.4rem,3vw,2.2rem);letter-spacing:.35em;color:var(--gold);text-transform:uppercase;margin-bottom:2rem}
+.ld-brand small{display:block;font-family:var(--ff-b);font-size:.5rem;letter-spacing:.5em;color:rgba(255,255,255,.3);margin-top:.4rem}
+.ld-bar{width:220px;height:1px;background:rgba(201,168,76,.2)}
+.ld-fill{height:100%;background:var(--gold);animation:lf 2.2s var(--ease) forwards}
+@keyframes lf{from{width:0}to{width:100%}}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.8rem 5vw;display:flex;align-items:center;justify-content:space-between;transition:all .4s var(--ease)}
+.nav.stuck{background:rgba(10,30,15,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:1rem 5vw;box-shadow:0 2px 24px rgba(0,0,0,.35)}
+.nav-logo{font-family:var(--ff-h);font-size:1rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;line-height:1}
+.nav-logo small{display:block;font-size:.45rem;letter-spacing:.5em;color:rgba(255,255,255,.35);margin-top:.3rem}
+nav ul{display:flex;gap:2.5rem;list-style:none}
+nav ul a{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.65);transition:color .3s}
+nav ul a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--fd)!important;padding:.55rem 1.6rem;font-weight:700;letter-spacing:.12em;transition:background .3s!important}
+.nav-cta:hover{background:var(--gold-l)!important}
+.nav-ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:.4rem}
+.nav-ham span{display:block;width:24px;height:1.5px;background:var(--gold);transition:all .3s}
+
+/* MOBILE MENU */
+.mob-menu{position:fixed;inset:0;background:var(--fd);z-index:998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;transform:translateX(100%);transition:transform .45s var(--ease)}
+.mob-menu.open{transform:translateX(0)}
+.mob-menu a{font-family:var(--ff-h);font-size:clamp(1.6rem,5vw,2.5rem);color:var(--white);transition:color .3s}
+.mob-menu a:hover{color:var(--gold)}
+.mob-close{position:absolute;top:1.5rem;right:5vw;background:none;border:none;color:var(--gold);font-size:2.5rem;cursor:pointer;line-height:1}
+
+/* HERO */
+.hero{position:relative;height:100vh;min-height:650px;display:flex;align-items:flex-end;padding-bottom:10vh;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 9s ease}
+.hero.go .hero-bg img{transform:scale(1)}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,30,15,.25) 0%,rgba(10,30,15,.08) 35%,rgba(10,30,15,.55) 65%,rgba(10,30,15,.97) 100%);z-index:1}
+.hero-c{position:relative;z-index:2;padding:0 5vw;max-width:1260px;width:100%}
+.hero-ey{display:inline-flex;align-items:center;gap:1rem;font-size:.58rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:1.6rem;opacity:0;animation:fu 1s ease .5s forwards}
+.hero-ey::before{content:'';display:block;width:42px;height:1px;background:var(--gold)}
+.hero-h1{font-family:var(--ff-h);font-size:clamp(2.4rem,6.5vw,6rem);font-weight:700;line-height:1.04;margin-bottom:1.4rem;opacity:0;animation:fu 1s ease .8s forwards}
+.hero-h1 em{font-style:italic;color:var(--gold-l)}
+.hero-sub{font-family:var(--ff-a);font-size:clamp(.95rem,1.8vw,1.45rem);font-weight:300;color:rgba(255,255,255,.78);max-width:660px;margin-bottom:2.8rem;line-height:1.65;opacity:0;animation:fu 1s ease 1.1s forwards}
+.hero-acts{display:flex;gap:1rem;flex-wrap:wrap;opacity:0;animation:fu 1s ease 1.4s forwards}
+.btn-p{background:var(--gold);color:var(--fd);padding:.95rem 2.6rem;font-size:.65rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;border:none;cursor:pointer;transition:all .35s var(--ease);display:inline-block}
+.btn-p:hover{background:var(--gold-l);transform:translateY(-2px)}
+.btn-s{border:1px solid rgba(255,255,255,.35);color:var(--white);padding:.95rem 2.6rem;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:all .35s var(--ease);display:inline-block}
+.btn-s:hover{border-color:var(--gold);color:var(--gold)}
+.hero-scroll{position:absolute;bottom:2.8rem;right:5vw;z-index:2;display:flex;flex-direction:column;align-items:center;gap:.6rem;opacity:0;animation:fu 1s ease 1.7s forwards}
+.hero-scroll-txt{font-size:.5rem;letter-spacing:.45em;text-transform:uppercase;color:rgba(255,255,255,.4);writing-mode:vertical-rl}
+.hero-scroll-l{width:1px;height:65px;background:linear-gradient(to bottom,var(--gold),transparent);animation:sp 2.2s ease-in-out infinite}
+@keyframes sp{0%,100%{opacity:1;transform:scaleY(1)}50%{opacity:.4;transform:scaleY(.6)}}
+@keyframes fu{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}
+
+/* STATS */
+.stats{background:var(--fd);border-top:1px solid rgba(201,168,76,.25);border-bottom:1px solid rgba(201,168,76,.25);display:grid;grid-template-columns:repeat(5,1fr)}
+.stat{text-align:center;padding:2.2rem 1.5rem;border-right:1px solid rgba(255,255,255,.07)}
+.stat:last-child{border-right:none}
+.stat-n{font-family:var(--ff-h);font-size:clamp(1.4rem,3vw,2.4rem);font-weight:700;color:var(--gold);display:block;line-height:1}
+.stat-l{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4);display:block;margin-top:.55rem}
+
+/* SECTIONS */
+.sec{padding:8rem 5vw;max-width:1320px;margin:0 auto}
+.sec-full{padding:8rem 5vw}
+.sec-tag{display:inline-flex;align-items:center;gap:.9rem;font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem}
+.sec-tag::before{content:'';width:30px;height:1px;background:var(--gold);display:block}
+.sec-h{font-family:var(--ff-h);font-size:clamp(1.9rem,4vw,3.6rem);font-weight:600;line-height:1.14;margin-bottom:1.4rem}
+.sec-p{font-size:.97rem;line-height:1.85;color:rgba(255,255,255,.65);max-width:720px}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform .9s ease}
+.rv.on{opacity:1;transform:translateY(0)}
+.rv-l{opacity:0;transform:translateX(-55px);transition:opacity .9s ease,transform .9s ease}
+.rv-l.on{opacity:1;transform:translateX(0)}
+.rv-r{opacity:0;transform:translateX(55px);transition:opacity .9s ease,transform .9s ease}
+.rv-r.on{opacity:1;transform:translateX(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+
+/* ABOUT */
+.about-bg{background:var(--fd)}
+.about-in{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;max-width:1200px;margin:0 auto}
+.about-img{height:580px;position:relative;overflow:hidden}
+.about-img::after{content:'';position:absolute;inset:0;border:1px solid rgba(201,168,76,.3);transform:translate(18px,18px);pointer-events:none;z-index:1}
+.about-txt p{font-size:.97rem;line-height:1.9;color:rgba(255,255,255,.65);margin-bottom:1.6rem}
+.about-q{font-family:var(--ff-a);font-size:1.4rem;font-style:italic;color:var(--gold-l);border-left:2px solid var(--gold);padding-left:1.6rem;margin:2.2rem 0;line-height:1.55}
+.about-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+.tag{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;padding:.4rem 1rem;border:1px solid rgba(201,168,76,.3);color:rgba(255,255,255,.5);transition:all .3s}
+.tag:hover{border-color:var(--gold);color:var(--gold)}
+
+/* GALLERY */
+.gal-bg{background:#090909}
+.gal-hdr{max-width:1200px;margin:0 auto 4rem}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:3px;max-width:1400px;margin:0 auto}
+.gi{position:relative;overflow:hidden;cursor:pointer;background:var(--fm)}
+.gi:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gi:nth-child(7){grid-column:span 2}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.gi:hover img{transform:scale(1.08)}
+.gi-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),transparent);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:1.4rem}
+.gi:hover .gi-ov{opacity:1}
+.gi-lbl{font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.gal-more{text-align:center;padding:3.5rem 5vw}
+
+/* POSITION */
+.pos-bg{background:linear-gradient(135deg,var(--fd) 0%,var(--fm) 100%)}
+.pos-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
+.pos-list{list-style:none;margin-top:1.8rem}
+.pos-list li{display:flex;gap:1rem;padding:1.15rem 0;border-bottom:1px solid rgba(255,255,255,.07);color:rgba(255,255,255,.7);font-size:.93rem;line-height:1.5}
+.pos-list li::before{content:'✦';color:var(--gold);flex-shrink:0;font-size:.65rem;margin-top:.18rem}
+.pos-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.18);padding:2.5rem;margin-top:2.2rem}
+.pos-card-h{font-family:var(--ff-h);font-size:1.25rem;color:var(--gold);margin-bottom:1rem}
+.pos-card p{font-size:.88rem;line-height:1.75;color:rgba(255,255,255,.6)}
+
+/* USES */
+.uses-bg{background:var(--carbon)}
+.uses-hdr{max-width:800px;margin:0 auto 5rem;text-align:center}
+.uses-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:1200px;margin:0 auto}
+.uc{background:var(--fd);padding:3rem 2.5rem;position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.uc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease)}
+.uc:hover::after{transform:scaleX(1)}
+.uc:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.uc-ico{font-size:2.4rem;margin-bottom:1.5rem;display:block}
+.uc-n{position:absolute;top:1.8rem;right:2rem;font-family:var(--ff-h);font-size:5rem;font-weight:700;color:rgba(201,168,76,.04);line-height:1}
+.uc-h{font-family:var(--ff-h);font-size:1.25rem;margin-bottom:.9rem}
+.uc-p{font-size:.83rem;line-height:1.72;color:rgba(255,255,255,.52)}
+.uc-ul{list-style:none;margin-top:1.4rem}
+.uc-ul li{font-size:.76rem;color:rgba(255,255,255,.42);padding:.3rem 0 .3rem 1rem;position:relative;line-height:1.4}
+.uc-ul li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+
+/* INVESTMENT */
+.inv-bg{background:var(--ivory);color:var(--text)}
+.inv-bg .sec-tag{color:var(--fb)}
+.inv-bg .sec-tag::before{background:var(--fb)}
+.inv-bg .sec-h{color:var(--fd)}
+.inv-intro{font-family:var(--ff-a);font-size:1.45rem;font-style:italic;color:var(--fb);max-width:820px;margin:0 auto 4.5rem;text-align:center;line-height:1.65}
+.inv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-bottom:4rem;max-width:1200px;margin:0 auto 4rem}
+.inv-c{background:var(--white);padding:2.5rem 2rem;border-bottom:3px solid var(--fg);box-shadow:0 4px 30px rgba(0,0,0,.07)}
+.inv-c-n{font-family:var(--ff-h);font-size:2.8rem;font-weight:700;color:var(--fm);line-height:1;display:block;margin-bottom:.8rem}
+.inv-c-t{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text);margin-bottom:.7rem}
+.inv-c-p{font-size:.83rem;line-height:1.6;color:var(--text-l)}
+.inv-stmt{background:var(--fd);color:var(--white);padding:4rem 4vw;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1200px;margin:0 auto}
+.inv-stmt-txt{font-family:var(--ff-h);font-size:clamp(1.4rem,2.5vw,2.4rem);font-style:italic;line-height:1.3;color:var(--gold-l)}
+.inv-figs{display:flex;flex-direction:column;gap:1.5rem}
+.inv-fig{border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:1.5rem}
+.inv-fig:last-child{border-bottom:none}
+.inv-fig-v{font-family:var(--ff-h);font-size:2rem;color:var(--gold);display:block}
+.inv-fig-d{font-size:.67rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+
+/* ECO */
+.eco-bg{background:linear-gradient(to bottom,var(--fd),var(--fm))}
+.eco-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:6rem;align-items:center}
+.eco-img{height:680px;position:relative}
+.eco-img img{width:100%;height:100%;object-fit:cover}
+.eco-badge{position:absolute;bottom:-2rem;right:-2rem;width:145px;height:145px;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:.8rem}
+.eco-badge-n{font-family:var(--ff-h);font-size:2.4rem;font-weight:700;color:var(--fd);line-height:1}
+.eco-badge-t{font-size:.48rem;letter-spacing:.2em;text-transform:uppercase;color:var(--fd);margin-top:.25rem}
+.eco-feats{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.8rem}
+.eco-f{padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.eco-f-i{font-size:1.5rem;margin-bottom:.7rem}
+.eco-f-t{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.eco-f-p{font-size:.8rem;color:rgba(255,255,255,.52);line-height:1.5}
+
+/* ASSETS */
+.ast-bg{background:var(--carbon)}
+.ast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:4rem}
+.ast-c{background:var(--fd);padding:3rem 2.5rem;border:1px solid rgba(201,168,76,.09);transition:border-color .3s}
+.ast-c:hover{border-color:rgba(201,168,76,.4)}
+.ast-v{font-family:var(--ff-h);font-size:2.5rem;color:var(--gold);display:block;margin-bottom:.5rem}
+.ast-t{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:1.4rem}
+.ast-p{font-size:.85rem;line-height:1.72;color:rgba(255,255,255,.58)}
+
+/* DOCS */
+.doc-bg{background:var(--fm)}
+.doc-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:6rem;align-items:start}
+.doc-list{list-style:none;margin-top:2rem}
+.doc-list li{display:flex;align-items:center;gap:1rem;padding:.95rem 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.88rem;color:rgba(255,255,255,.62)}
+.doc-chk{width:22px;height:22px;background:rgba(201,168,76,.14);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:.7rem;border-radius:50%;flex-shrink:0}
+.doc-hl{background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.22);padding:2.8rem}
+.doc-hl p{font-family:var(--ff-a);font-size:1.22rem;font-style:italic;color:var(--gold-l);line-height:1.65;margin-bottom:1.4rem}
+.doc-hl small{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.3)}
+
+/* PRICE */
+.price-band{background:var(--fd);padding:5.5rem 5vw;text-align:center;border-top:1px solid rgba(201,168,76,.2);border-bottom:1px solid rgba(201,168,76,.2)}
+.price-lbl{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:1rem}
+.price-amt{font-family:var(--ff-h);font-size:clamp(2.6rem,7vw,5.5rem);font-weight:700;color:var(--gold);line-height:1;margin-bottom:.5rem}
+.price-cur{font-size:.65rem;letter-spacing:.35em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:2rem}
+.price-note{font-family:var(--ff-a);font-size:1.1rem;font-style:italic;color:rgba(255,255,255,.5);margin-bottom:2.8rem}
+.price-usd{font-size:.78rem;letter-spacing:.15em;color:rgba(255,255,255,.28);margin-bottom:2.8rem}
+
+/* QUOTE */
+.qt-bg{background:var(--gold);padding:6rem 5vw}
+.qt-in{max-width:900px;margin:0 auto;text-align:center}
+.qt-txt{font-family:var(--ff-h);font-size:clamp(1.45rem,3vw,2.5rem);font-style:italic;color:var(--fd);line-height:1.4;margin-bottom:2rem}
+.qt-auth{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(10,30,15,.55)}
+
+/* CONTACT */
+.cnt-bg{background:var(--ivory);color:var(--text)}
+.cnt-bg .sec-tag{color:var(--fb)}
+.cnt-bg .sec-tag::before{background:var(--fb)}
+.cnt-bg .sec-h{color:var(--fd)}
+.cnt-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6rem}
+.cnt-info p{font-size:.95rem;line-height:1.82;color:var(--text-l);margin-bottom:1.8rem}
+.cnt-mthds{display:flex;flex-direction:column;gap:1rem;margin-top:2.5rem}
+.cnt-m{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.5rem;background:var(--white);border:1px solid rgba(0,0,0,.07);transition:all .35s var(--ease);color:var(--text)}
+.cnt-m:hover{background:var(--fd);color:var(--white);border-color:var(--fd)}
+.cnt-m-ico{width:40px;height:40px;background:var(--fd);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1rem;border-radius:50%;flex-shrink:0;transition:all .35s}
+.cnt-m:hover .cnt-m-ico{background:var(--gold);color:var(--fd)}
+.cnt-m-info strong{display:block;font-size:.83rem;font-weight:700}
+.cnt-m-info span{font-size:.72rem;color:var(--text-l)}
+.cnt-m:hover .cnt-m-info span{color:rgba(255,255,255,.55)}
+.form-g{margin-bottom:1.5rem}
+.form-g label{display:block;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--text-l);margin-bottom:.55rem}
+.form-g input,.form-g select,.form-g textarea{width:100%;padding:.85rem 1rem;background:var(--white);border:1px solid rgba(0,0,0,.1);font-family:var(--ff-b);font-size:.88rem;color:var(--text);outline:none;transition:border-color .3s;border-radius:0;appearance:none}
+.form-g input:focus,.form-g select:focus,.form-g textarea:focus{border-color:var(--fb)}
+.form-g textarea{height:115px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-sub{background:var(--fd);color:var(--gold);border:none;padding:1.1rem;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:background .3s;width:100%;font-family:var(--ff-b);font-weight:700}
+.form-sub:hover{background:var(--fb)}
+
+/* FOOTER */
+footer{background:#050E07;padding:4.5rem 5vw;border-top:1px solid rgba(201,168,76,.18)}
+.foot-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:4rem}
+.foot-brand{font-family:var(--ff-h);font-size:1.2rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-bottom:1rem}
+.foot-brand small{display:block;font-size:.48rem;letter-spacing:.5em;color:rgba(255,255,255,.28);margin-top:.3rem}
+.foot-desc{font-size:.8rem;line-height:1.75;color:rgba(255,255,255,.32)}
+.foot-h{font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem}
+.foot-ul{list-style:none;display:flex;flex-direction:column;gap:.72rem}
+.foot-ul a{font-size:.8rem;color:rgba(255,255,255,.38);transition:color .3s}
+.foot-ul a:hover{color:var(--gold)}
+.foot-btm{max-width:1200px;margin:3rem auto 0;padding-top:2rem;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.foot-copy{font-size:.68rem;color:rgba(255,255,255,.22)}
+
+/* LIGHTBOX */
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:9500;display:none;align-items:center;justify-content:center;padding:2rem}
+#lb.open{display:flex}
+#lb img{max-width:90vw;max-height:88vh;object-fit:contain;width:auto;height:auto}
+.lb-close{position:absolute;top:1.8rem;right:2rem;font-size:2.2rem;color:var(--white);cursor:pointer;background:none;border:none;line-height:1;opacity:.7;transition:opacity .3s}
+.lb-close:hover{opacity:1}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--white);cursor:pointer;background:rgba(255,255,255,.1);border:none;width:52px;height:52px;display:flex;align-items:center;justify-content:center;transition:background .3s}
+.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.22)}
+.lb-prev{left:1.5rem}
+.lb-next{right:1.5rem}
+.lb-cap{position:absolute;bottom:1.8rem;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+
+/* WHATSAPP */
+.wa{position:fixed;bottom:2.2rem;right:2.2rem;z-index:5000;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .3s,box-shadow .3s}
+.wa:hover{transform:scale(1.12);box-shadow:0 6px 32px rgba(37,211,102,.6)}
+.wa svg{width:28px;height:28px;fill:white}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+.about-in,.pos-in,.eco-in,.doc-in,.cnt-in{grid-template-columns:1fr;gap:3.5rem}
+.inv-grid{grid-template-columns:1fr 1fr}
+.uses-grid{grid-template-columns:1fr 1fr}
+.stats{grid-template-columns:repeat(3,1fr)}
+.foot-in{grid-template-columns:1fr 1fr}
+.gal-grid{grid-template-columns:repeat(3,1fr)}
+.gi:nth-child(1){grid-column:span 2}
+.inv-stmt{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+nav ul,.nav-cta{display:none}
+.nav-ham{display:flex}
+.uses-grid,.inv-grid,.ast-grid{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr 1fr}
+.gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+.gi:nth-child(1){grid-column:span 2;grid-row:span 1}
+.gi:nth-child(7){grid-column:span 2}
+.foot-in{grid-template-columns:1fr;gap:2.5rem}
+.foot-btm{flex-direction:column;text-align:center}
+.cnt-in{grid-template-columns:1fr;gap:3rem}
+.form-row{grid-template-columns:1fr}
+.doc-in{grid-template-columns:1fr}
+.eco-badge{right:0;bottom:-1.5rem}
+.hero-scroll{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-brand">Fincas Sauzalito<small>Reserva Privada · Barbas Bremen · Pereira</small></div>
+  <div class="ld-bar"><div class="ld-fill"></div></div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="#activo" onclick="closeMob()">El Activo</a>
+  <a href="#galeria" onclick="closeMob()">Galería</a>
+  <a href="#usos" onclick="closeMob()">Usos</a>
+  <a href="#inversion" onclick="closeMob()">Inversión</a>
+  <a href="#conservacion" onclick="closeMob()">Conservación</a>
+  <a href="#contacto" onclick="closeMob()">Contacto</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="navbar">
+  <div class="nav-logo">Fincas Sauzalito<small>Reserva Privada · Barbas Bremen</small></div>
+  <ul>
+    <li><a href="#activo">El Activo</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#usos">Usos</a></li>
+    <li><a href="#inversion">Inversión</a></li>
+    <li><a href="#conservacion">Conservación</a></li>
+    <li><a href="#contacto" class="nav-cta">Contactar</a></li>
+  </ul>
+  <div class="nav-ham" id="hamBtn" onclick="openMob()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"><img src="images/finca-oriental-1.jpg" alt="Fincas Sauzalito — Vista panorámica desde el corredor Barbas Bremen" loading="eager"></div>
+  <div class="hero-ov"></div>
+  <div class="hero-c">
+    <div class="hero-ey">Parque Natural Barbas Bremen · Pereira, Risaralda · Colombia</div>
+    <h1 class="hero-h1">No es una finca.<br><em>Es una reserva privada</em><br>de alto valor estratégico.</h1>
+    <p class="hero-sub">12 hectáreas de biosfera certificada en el corazón del corredor ecológico más importante de Risaralda. Un activo único, irreplicable y en plena operación.</p>
+    <div class="hero-acts">
+      <a href="#activo" class="btn-p">Descubrir el Activo</a>
+      <a href="paquete-comercial.html" class="btn-s" target="_blank">Dossier Completo</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-l"></div>
+    <span class="hero-scroll-txt">Explorar</span>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats rv">
+  <div class="stat"><span class="stat-n">12.07</span><span class="stat-l">Hectáreas Totales</span></div>
+  <div class="stat"><span class="stat-n">120.700</span><span class="stat-l">m² Certificados</span></div>
+  <div class="stat"><span class="stat-n">3.468</span><span class="stat-l">Árboles de Eucalipto</span></div>
+  <div class="stat"><span class="stat-n">$366M</span><span class="stat-l">Avalúo Forestal COP</span></div>
+  <div class="stat"><span class="stat-n">2</span><span class="stat-l">Predios · Op. Activa</span></div>
+</div>
+
+<!-- ABOUT / EL ACTIVO -->
+<section class="about-bg sec-full" id="activo">
+  <div class="about-in">
+    <div class="about-img rv-l">
+      <img src="images/finca-occidental-1.jpg" alt="Fincas Sauzalito — Vista occidental de la reserva">
+    </div>
+    <div class="about-txt rv-r">
+      <div class="sec-tag">El Activo</div>
+      <h2 class="sec-h">Una posición que<br>no se puede replicar.</h2>
+      <div class="about-q">"La escasez no es un argumento de venta. Es la realidad de un ecosistema que tardó miles de años en construirse."</div>
+      <p>Fincas Sauzalito no es una propiedad rural convencional. Es una <strong>Reserva Privada de Conservación y Ecoturismo</strong> ubicada dentro del Parque Natural Barbas Bremen, uno de los corredores ecológicos más biodiversos y protegidos de Colombia.</p>
+      <p>Con 12.07 hectáreas distribuidas en dos predios de titulación impecable, el activo combina operación ecoturística activa, senderismo, caballerizas, bosque maderable certificado y una reserva ambiental de altísimo valor. A 45 minutos del Aeropuerto Internacional Matecaña de Pereira.</p>
+      <p>El inventario forestal certificado de 3.468 árboles de eucalipto, con avalúo de $366.3 millones COP, establece un piso de valor tangible que protege la inversión desde el primer día.</p>
+      <div class="about-tags">
+        <span class="tag">Operación Activa</span>
+        <span class="tag">Bosque Certificado</span>
+        <span class="tag">Alta Biodiversidad</span>
+        <span class="tag">Jurídica Impecable</span>
+        <span class="tag">Corredor Ecológico</span>
+        <span class="tag">45 min · Pereira</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gal-bg sec-full" id="galeria">
+  <div class="gal-hdr">
+    <div class="sec-tag rv">Galería del Activo</div>
+    <h2 class="sec-h rv d1">La naturaleza habla<br>por sí misma.</h2>
+    <p class="sec-p rv d2">Cada metro cuadrado de Fincas Sauzalito cuenta una historia de biodiversidad, conservación y potencial sin límites.</p>
+  </div>
+  <div class="gal-grid" id="gallery">
+    <div class="gi rv" data-src="images/finca-oriental-1.jpg" data-cap="Vista panorámica — Predio Oriental">
+      <img src="images/finca-oriental-1.jpg" alt="Vista panorámica del predio oriental">
+      <div class="gi-ov"><span class="gi-lbl">Vista Panorámica</span></div>
+    </div>
+    <div class="gi rv d1" data-src="images/bosque-1.jpg" data-cap="Reserva forestal de eucalipto certificado">
+      <img src="images/bosque-1.jpg" alt="Bosque de eucalipto certificado">
+      <div class="gi-ov"><span class="gi-lbl">Bosque Certificado</span></div>
+    </div>
+    <div class="gi rv d2" data-src="images/sendero-1.jpg" data-cap="Red de senderos de senderismo">
+      <img src="images/sendero-1.jpg" alt="Senderos de senderismo">
+      <div class="gi-ov"><span class="gi-lbl">Senderos</span></div>
+    </div>
+    <div class="gi rv d1" data-src="images/finca-occidental-1.jpg" data-cap="Predio occidental — vista principal">
+      <img src="images/finca-occidental-1.jpg" alt="Predio occidental de la reserva">
+      <div class="gi-ov"><span class="gi-lbl">Predio Occidental</span></div>
+    </div>
+    <div class="gi rv d2" data-src="images/caballeriza-1.jpg" data-cap="Caballerizas de la reserva">
+      <img src="images/caballeriza-1.jpg" alt="Caballerizas">
+      <div class="gi-ov"><span class="gi-lbl">Caballerizas</span></div>
+    </div>
+    <div class="gi rv d3" data-src="images/capilla-1.jpg" data-cap="Capilla patrimonial del predio">
+      <img src="images/capilla-1.jpg" alt="Capilla">
+      <div class="gi-ov"><span class="gi-lbl">Capilla</span></div>
+    </div>
+    <div class="gi rv d1" data-src="images/bosque-2.jpg" data-cap="Bosque nativo — interior">
+      <img src="images/bosque-2.jpg" alt="Interior del bosque nativo">
+      <div class="gi-ov"><span class="gi-lbl">Bosque Interior</span></div>
+    </div>
+    <div class="gi rv d2" data-src="images/sendero-2.jpg" data-cap="Sendero ecológico entre la reserva">
+      <img src="images/sendero-2.jpg" alt="Sendero ecológico">
+      <div class="gi-ov"><span class="gi-lbl">Ruta Ecológica</span></div>
+    </div>
+    <div class="gi rv d3" data-src="images/finca-oriental-2.jpg" data-cap="Vista oriental — segundo ángulo">
+      <img src="images/finca-oriental-2.jpg" alt="Segunda vista del predio oriental">
+      <div class="gi-ov"><span class="gi-lbl">Vista Oriental</span></div>
+    </div>
+    <div class="gi rv d1" data-src="images/esparcimiento-1.jpg" data-cap="Zona de esparcimiento y recreación">
+      <img src="images/esparcimiento-1.jpg" alt="Zona de esparcimiento">
+      <div class="gi-ov"><span class="gi-lbl">Área de Esparcimiento</span></div>
+    </div>
+    <div class="gi rv d2" data-src="images/porteria-1.jpg" data-cap="Portería de acceso principal">
+      <img src="images/porteria-1.jpg" alt="Portería de acceso">
+      <div class="gi-ov"><span class="gi-lbl">Acceso Principal</span></div>
+    </div>
+    <div class="gi rv d3" data-src="images/finca-occidental-2.jpg" data-cap="Predio occidental — terrenos">
+      <img src="images/finca-occidental-2.jpg" alt="Terrenos del predio occidental">
+      <div class="gi-ov"><span class="gi-lbl">Terrenos</span></div>
+    </div>
+  </div>
+  <div class="gal-more rv d2">
+    <p style="font-family:var(--ff-a);font-style:italic;font-size:1.1rem;color:rgba(255,255,255,.45);margin-bottom:1.5rem">¿Desea ver el portafolio fotográfico completo?</p>
+    <a href="#contacto" class="btn-s">Solicitar Acceso al Portafolio</a>
+  </div>
+</section>
+
+<!-- STRATEGIC POSITION -->
+<section class="pos-bg sec-full" id="ubicacion">
+  <div class="pos-in">
+    <div class="rv-l">
+      <div class="sec-tag">Posición Estratégica</div>
+      <h2 class="sec-h">En el corazón del<br>corredor Barbas Bremen.</h2>
+      <p class="sec-p" style="margin-bottom:2rem">El Parque Natural Barbas Bremen es uno de los sistemas de protección ecológica más importantes del Eje Cafetero. Ser parte de él no es un detalle. Es la ventaja competitiva más poderosa que tiene este activo.</p>
+      <ul class="pos-list">
+        <li>Vereda Yarumal, Corregimiento de Arabia, Pereira, Risaralda</li>
+        <li>A 45 minutos del Aeropuerto Internacional Matecaña de Pereira</li>
+        <li>Dentro del corredor ecológico certificado Barbas Bremen</li>
+        <li>Alta biodiversidad documentada: aves, mamíferos, flora endémica</li>
+        <li>Conectividad con el Parque Regional Natural Ucumarí y la Selva de Florencia</li>
+        <li>Zona de alta pluviosidad y captación hídrica estratégica</li>
+        <li>Entorno de reserva natural protegida: imposibilidad de desarrollo masivo adyacente</li>
+        <li>Acceso vial consolidado desde Pereira</li>
+      </ul>
+    </div>
+    <div class="rv-r">
+      <img src="images/finca-occidental-3.jpg" alt="Entorno natural del corredor Barbas Bremen" style="width:100%;height:420px;object-fit:cover;margin-bottom:2rem">
+      <div class="pos-card">
+        <div class="pos-card-h">¿Por qué Barbas Bremen?</div>
+        <p>El corredor ecológico Barbas Bremen es refugio de más de 200 especies de aves, 40 especies de mamíferos y cientos de especies vegetales endémicas. Su declaratoria como parque natural lo protege permanentemente del desarrollo urbanístico, garantizando que el entorno de este activo no pueda ser transformado. Eso es escasez absoluta y protección de valor a perpetuidad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="uses-bg sec-full" id="usos">
+  <div class="uses-hdr">
+    <div class="sec-tag rv" style="justify-content:center">Usos Potenciales</div>
+    <h2 class="sec-h rv d1" style="text-align:center">Un activo.<br>Seis visiones de alto valor.</h2>
+    <p class="rv d2" style="text-align:center;color:rgba(255,255,255,.55);font-size:.95rem;max-width:600px;margin:0 auto">Cada tipo de comprador tiene una razón poderosa para adquirir Fincas Sauzalito. Estas son las seis.</p>
+  </div>
+  <div class="uses-grid">
+
+    <div class="uc rv">
+      <span class="uc-n">01</span>
+      <span class="uc-ico">🏨</span>
+      <h3 class="uc-h">Hotel Boutique de Naturaleza</h3>
+      <p class="uc-p">El mercado del ecoturismo de lujo en Colombia crece al 23% anual. Un lodge de 10-15 habitaciones premium en Barbas Bremen puede alcanzar tarifas de $350–$800 USD/noche y ocupaciones superiores al 70% en temporada alta.</p>
+      <ul class="uc-ul">
+        <li>Infraestructura base ya existente</li>
+        <li>Senderos y caballerizas operativas</li>
+        <li>Diferenciación total frente a haciendas cafeteras</li>
+        <li>Potencial de certificación internacional (Rainforest Alliance, Green Key)</li>
+        <li>Conexión directa con Pereira y el Eje Cafetero turístico</li>
+      </ul>
+    </div>
+
+    <div class="uc rv d1">
+      <span class="uc-n">02</span>
+      <span class="uc-ico">⛺</span>
+      <h3 class="uc-h">Glamping Premium</h3>
+      <p class="uc-p">El mercado glamping en Colombia creció 340% en 5 años. Bajo CAPEX inicial, alta rentabilidad por unidad, demanda sostenida en fines de semana y temporadas. El modelo ideal para un retorno rápido sobre la inversión.</p>
+      <ul class="uc-ul">
+        <li>8–15 unidades de glamping a $180–$380 USD/noche</li>
+        <li>Senderos y entorno natural listos</li>
+        <li>Segmento millennial y Gen-X de alto poder adquisitivo</li>
+        <li>Ventas directas vía Instagram y WhatsApp</li>
+        <li>ROI estimado: 18–28% anual sobre CAPEX</li>
+      </ul>
+    </div>
+
+    <div class="uc rv d2">
+      <span class="uc-n">03</span>
+      <span class="uc-ico">🌿</span>
+      <h3 class="uc-h">Reserva Natural Privada</h3>
+      <p class="uc-p">Para quienes buscan privacidad absoluta y legado natural. Una reserva privada dentro de Barbas Bremen es un activo irreplicable que combina goce exclusivo con valorización garantizada y potencial de exención tributaria.</p>
+      <ul class="uc-ul">
+        <li>Declaratoria como Reserva Natural de la Sociedad Civil (RNSC)</li>
+        <li>Beneficios tributarios aplicables</li>
+        <li>Programa de monitoreo científico de biodiversidad</li>
+        <li>Privacidad total con acceso controlado</li>
+        <li>Naming rights: "Reserva Privada [Nombre Familiar]"</li>
+      </ul>
+    </div>
+
+    <div class="uc rv d1">
+      <span class="uc-n">04</span>
+      <span class="uc-ico">🏛️</span>
+      <h3 class="uc-h">Family Office & Legado</h3>
+      <p class="uc-p">Los activos de tierra en Colombia se han valorizado un 12–18% anual en zonas de alta protección ambiental. Para familias de alto patrimonio, Fincas Sauzalito es protección patrimonial, legado generacional y refugio privado en un solo activo.</p>
+      <ul class="uc-ul">
+        <li>Protección contra inflación y volatilidad financiera</li>
+        <li>Diversificación de portafolio en activos reales</li>
+        <li>Creación de fundación familiar ambiental</li>
+        <li>Uso privado familiar con operación de ingresos pasivos</li>
+        <li>Valorización documentada y proyectable a 10–20 años</li>
+      </ul>
+    </div>
+
+    <div class="uc rv d2">
+      <span class="uc-n">05</span>
+      <span class="uc-ico">🌎</span>
+      <h3 class="uc-h">Fondos de Impacto ESG</h3>
+      <p class="uc-p">Colombia es el segundo país más biodiverso del mundo. Los fondos de impacto ambiental buscan activos como este para cumplir criterios ESG, generar créditos de carbono y presentar storytelling de impacto ante inversionistas internacionales.</p>
+      <ul class="uc-ul">
+        <li>Alineado con ODS 13, 15 de la ONU</li>
+        <li>Potencial REDD+ y mercados voluntarios de carbono</li>
+        <li>Métricas de biodiversidad documentables y certificables</li>
+        <li>Reportes ESG de alto impacto narrativo</li>
+        <li>Compatible con fondos internacionales de conservación</li>
+      </ul>
+    </div>
+
+    <div class="uc rv d3">
+      <span class="uc-n">06</span>
+      <span class="uc-ico">🎓</span>
+      <h3 class="uc-h">Centro Educativo Ambiental</h3>
+      <p class="uc-p">La demanda de experiencias educativas en entornos naturales por parte de universidades, colegios y corporaciones crece exponencialmente. Un centro de educación ambiental en Barbas Bremen sería el primero de su nivel en el Eje Cafetero.</p>
+      <ul class="uc-ul">
+        <li>Alianzas con universidades de Pereira y Manizales</li>
+        <li>Programas de CSR corporativo y team building premium</li>
+        <li>Laboratorio vivo de biodiversidad tropical</li>
+        <li>Certificación de programas por Ministerio de Ambiente</li>
+        <li>Ingresos recurrentes por convenios institucionales</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="inv-bg sec-full" id="inversion">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="sec-tag rv" style="justify-content:center">Argumentos de Inversión</div>
+    <h2 class="sec-h rv d1" style="text-align:center">El caso financiero<br>es irrefutable.</h2>
+    <p class="inv-intro rv d2">"En un mundo donde el capital busca desesperadamente refugio, los activos de tierra certificada dentro de ecosistemas protegidos son la nueva clase de activos de lujo."</p>
+    <div class="inv-grid rv d2">
+      <div class="inv-c">
+        <span class="inv-c-n">12–18%</span>
+        <div class="inv-c-t">Valorización Anual Histórica</div>
+        <p class="inv-c-p">Tierras en zonas de protección ambiental en Risaralda han registrado valorización de 12 a 18% anual durante la última década. La escasez de activos equivalentes acelera esta tendencia.</p>
+      </div>
+      <div class="inv-c">
+        <span class="inv-c-n">Día 1</span>
+        <div class="inv-c-t">Ingresos Desde Hoy</div>
+        <p class="inv-c-p">La operación ecoturística activa garantiza flujo de caja desde el primer día. No es un proyecto: es un activo en operación con potencial de escala inmediata.</p>
+      </div>
+      <div class="inv-c">
+        <span class="inv-c-n">$366M</span>
+        <div class="inv-c-t">Piso de Valor COP</div>
+        <p class="inv-c-p">El inventario forestal certificado de 3.468 árboles de eucalipto establece un piso de valor de $366.3 millones COP independiente del uso que se le dé al predio.</p>
+      </div>
+      <div class="inv-c">
+        <span class="inv-c-n">∞</span>
+        <div class="inv-c-t">Escasez Absoluta</div>
+        <p class="inv-c-p">Dentro del corredor Barbas Bremen no puede desarrollarse nada nuevo. Los activos existentes son los únicos disponibles. Esta escasez es permanente y estructural, no coyuntural.</p>
+      </div>
+    </div>
+    <div class="inv-stmt rv d3">
+      <div class="inv-stmt-txt">"No compra tierra. Compra el derecho a ser custodio de un ecosistema que el mundo entero quiere preservar."</div>
+      <div class="inv-figs">
+        <div class="inv-fig">
+          <span class="inv-fig-v">$3.980.000.000</span>
+          <span class="inv-fig-d">Valor de venta · COP</span>
+        </div>
+        <div class="inv-fig">
+          <span class="inv-fig-v">$366.300.000</span>
+          <span class="inv-fig-d">Avalúo forestal certificado · COP</span>
+        </div>
+        <div class="inv-fig">
+          <span class="inv-fig-v">$32.974/m²</span>
+          <span class="inv-fig-d">Precio por metro cuadrado</span>
+        </div>
+        <div class="inv-fig">
+          <span class="inv-fig-v">2 Predios</span>
+          <span class="inv-fig-d">Mat. 290-XXXXX · Mat. 290-XXXXX</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSERVATION -->
+<section class="eco-bg sec-full" id="conservacion">
+  <div class="eco-in">
+    <div class="rv-l" style="position:relative">
+      <div class="eco-img">
+        <img src="images/bosque-1.jpg" alt="Bosque nativo protegido de Fincas Sauzalito">
+      </div>
+      <div class="eco-badge">
+        <span class="eco-badge-n">3.468</span>
+        <span class="eco-badge-t">Árboles<br>Certificados</span>
+      </div>
+    </div>
+    <div class="rv-r">
+      <div class="sec-tag">Conservación Ambiental</div>
+      <h2 class="sec-h">Cada árbol es<br>una inversión futura.</h2>
+      <p class="sec-p" style="margin-bottom:2rem">Ser propietario de Fincas Sauzalito es contribuir activamente a la preservación de uno de los pulmones más importantes del Eje Cafetero. Y eso, en 2025, tiene un valor económico tangible y creciente.</p>
+      <div class="eco-feats">
+        <div class="eco-f rv d1">
+          <div class="eco-f-i">🌱</div>
+          <div class="eco-f-t">Captura de Carbono</div>
+          <p class="eco-f-p">Potencial de certificación REDD+ y mercados voluntarios de carbono. Ingresos adicionales por créditos de CO₂ verificados.</p>
+        </div>
+        <div class="eco-f rv d2">
+          <div class="eco-f-i">🦅</div>
+          <div class="eco-f-t">Alta Biodiversidad</div>
+          <p class="eco-f-p">+200 especies de aves y fauna silvestre documentada dentro del corredor. Refugio de especies endémicas y en estado vulnerable.</p>
+        </div>
+        <div class="eco-f rv d3">
+          <div class="eco-f-i">💧</div>
+          <div class="eco-f-t">Reserva Hídrica</div>
+          <p class="eco-f-p">Zona estratégica de captación y regulación hídrica para comunidades rurales de Risaralda. Valor ecosistémico certificable.</p>
+        </div>
+        <div class="eco-f rv d4">
+          <div class="eco-f-i">🏆</div>
+          <div class="eco-f-t">Certificaciones ODS</div>
+          <p class="eco-f-p">Compatible con ODS 13 (Acción por el Clima), ODS 15 (Vida de Ecosistemas Terrestres). Storytelling ESG de primer nivel.</p>
+        </div>
+        <div class="eco-f rv d2">
+          <div class="eco-f-i">🌍</div>
+          <div class="eco-f-t">Corredor Certificado</div>
+          <p class="eco-f-p">Parte integral del corredor biológico Barbas Bremen, reconocido por la UICN como zona prioritaria de conservación en los Andes colombianos.</p>
+        </div>
+        <div class="eco-f rv d3">
+          <div class="eco-f-i">📋</div>
+          <div class="eco-f-t">Documentación ANLA</div>
+          <p class="eco-f-p">Certificados ambientales vigentes, usos del suelo definidos y permisos en regla. Cero riesgo regulatorio para el inversionista.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFIED ASSETS -->
+<section class="ast-bg sec-full" id="activos">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="sec-tag rv">Activos Certificados</div>
+    <h2 class="sec-h rv d1">Todo valorizado.<br>Todo documentado.</h2>
+    <p class="sec-p rv d2">Cada activo dentro de Fincas Sauzalito ha sido inventariado, valuado y certificado profesionalmente. El comprador accede a certeza total, no a estimados.</p>
+    <div class="ast-grid">
+      <div class="ast-c rv">
+        <span class="ast-v">82.300 m²</span>
+        <div class="ast-t">Predio 1 · Mat. 290-XXXXX</div>
+        <p class="ast-p">Predio principal con operación ecoturística, senderismo, caballerizas y bosque nativo. Mayor porcentaje del inventario forestal de eucalipto. Acceso directo desde vía principal.</p>
+      </div>
+      <div class="ast-c rv d1">
+        <span class="ast-v">38.400 m²</span>
+        <div class="ast-t">Predio 2 · Mat. 290-XXXXX</div>
+        <p class="ast-p">Predio complementario con reserva ambiental y bosque maderable. Amplía el perímetro protegido y refuerza la conectividad ecológica del activo. Potencial de desarrollo adicional.</p>
+      </div>
+      <div class="ast-c rv d2">
+        <span class="ast-v">3.468</span>
+        <div class="ast-t">Árboles de Eucalipto Certificados</div>
+        <p class="ast-p">Inventario forestal profesionalmente certificado con avalúo de $366.3 millones COP. Representa el piso de valor tangible del activo, independiente del uso o desarrollo futuro del predio.</p>
+      </div>
+      <div class="ast-c rv d1">
+        <span class="ast-v">Activa</span>
+        <div class="ast-t">Operación Ecoturística</div>
+        <p class="ast-p">Operación vigente de senderismo, actividades ecológicas y caballerismo. Generación de ingresos desde el día uno para el nuevo propietario. Transición operativa garantizada.</p>
+      </div>
+      <div class="ast-c rv d2">
+        <span class="ast-v">100%</span>
+        <div class="ast-t">Documentación Jurídica Completa</div>
+        <p class="ast-p">Escrituras, certificados catastrales, certificados de libertad y tradición, historial completo de propiedad, paz y salvo de impuestos. Cierre notarial sin fricciones.</p>
+      </div>
+      <div class="ast-c rv d3">
+        <span class="ast-v">Vigentes</span>
+        <div class="ast-t">Certificados Ambientales</div>
+        <p class="ast-p">Certificados ambientales vigentes, certificados de uso del suelo, certificados catastrales y todos los permisos requeridos para operación ecoturística y forestal. Cero contingencias ambientales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTATION -->
+<section class="doc-bg sec-full" id="documentacion">
+  <div class="doc-in">
+    <div class="rv-l">
+      <div class="sec-tag">Seguridad Jurídica</div>
+      <h2 class="sec-h">Compre con la<br>certeza total.</h2>
+      <p class="sec-p" style="margin-bottom:1.5rem">La documentación jurídica de Fincas Sauzalito es impecable. Cada certificado, cada escritura, cada permiso está en regla. El comprador accede a una transacción sin sorpresas.</p>
+      <ul class="doc-list">
+        <li><span class="doc-chk">✓</span>Avalúo comercial profesional vigente</li>
+        <li><span class="doc-chk">✓</span>Avalúo forestal certificado por perito</li>
+        <li><span class="doc-chk">✓</span>Escritura pública Predio 1 (Mat. 290-XXXX)</li>
+        <li><span class="doc-chk">✓</span>Escritura pública Predio 2 (Mat. 290-XXXX)</li>
+        <li><span class="doc-chk">✓</span>Certificados de libertad y tradición vigentes</li>
+        <li><span class="doc-chk">✓</span>Certificados catastrales actualizados</li>
+        <li><span class="doc-chk">✓</span>Certificados de uso del suelo</li>
+        <li><span class="doc-chk">✓</span>Certificados ambientales CARDER</li>
+        <li><span class="doc-chk">✓</span>Paz y salvo de impuestos prediales</li>
+        <li><span class="doc-chk">✓</span>Inventario forestal certificado (3.468 árboles)</li>
+        <li><span class="doc-chk">✓</span>Historial completo de propiedad</li>
+      </ul>
+    </div>
+    <div class="rv-r">
+      <img src="images/capilla-2.jpg" alt="Predio Fincas Sauzalito" style="width:100%;height:320px;object-fit:cover;margin-bottom:2rem">
+      <div class="doc-hl">
+        <p>"Este activo no requiere diligencia extraordinaria. Requiere visión. La documentación está lista. El activo espera al propietario correcto."</p>
+        <small>Fincas Sauzalito · Dossier Comercial 2025</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<div class="price-band rv">
+  <div class="price-lbl">Valor de Venta</div>
+  <div class="price-amt">$3.980.000.000</div>
+  <div class="price-cur">Pesos Colombianos (COP)</div>
+  <div class="price-usd">≈ USD 975,000 · ≈ EUR 895,000 · Tipo de cambio referencial</div>
+  <p class="price-note">"Un activo que no se puede replicar, a un precio que no durará."</p>
+  <a href="#contacto" class="btn-p">Iniciar Conversación de Compra</a>
+</div>
+
+<!-- QUOTE -->
+<div class="qt-bg rv">
+  <div class="qt-in">
+    <p class="qt-txt">"No compra metros cuadrados. Compra el último activo disponible dentro de un ecosistema protegido para siempre. Eso no tiene precio de catálogo. Tiene precio de visión."</p>
+    <span class="qt-auth">Fincas Sauzalito · Reserva Privada Barbas Bremen</span>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="cnt-bg sec-full" id="contacto">
+  <div class="cnt-in">
+    <div class="rv-l">
+      <div class="sec-tag">Contacto Exclusivo</div>
+      <h2 class="sec-h">El primer paso es<br>una conversación.</h2>
+      <p class="cnt-info">Esta es una transacción de alto valor que merece atención personalizada. Nuestro equipo especializado en activos rurales premium está disponible para atender su consulta de forma confidencial y profesional.</p>
+      <p class="cnt-info" style="margin-top:-.5rem">Acceda al dossier completo, solicite visita al predio o inicie el proceso de debida diligencia directamente con el vendedor.</p>
+      <div class="cnt-mthds">
+        <a href="https://wa.me/573000000000?text=Hola,%20estoy%20interesado%20en%20Fincas%20Sauzalito%20-%20Reserva%20Privada%20Barbas%20Bremen.%20Deseo%20información%20confidencial%20del%20activo." class="cnt-m" target="_blank">
+          <div class="cnt-m-ico">💬</div>
+          <div class="cnt-m-info"><strong>WhatsApp Directo</strong><span>Respuesta en menos de 2 horas</span></div>
+        </a>
+        <a href="mailto:ventas@fincassauzalito.com?subject=Consulta%20Confidencial%20-%20Fincas%20Sauzalito" class="cnt-m">
+          <div class="cnt-m-ico">✉️</div>
+          <div class="cnt-m-info"><strong>Correo Confidencial</strong><span>ventas@fincassauzalito.com</span></div>
+        </a>
+        <a href="paquete-comercial.html" class="cnt-m" target="_blank">
+          <div class="cnt-m-ico">📄</div>
+          <div class="cnt-m-info"><strong>Dossier Comercial Completo</strong><span>Estrategia · Cifras · Materiales</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="rv-r">
+      <div class="sec-tag" style="margin-bottom:.5rem">Solicitud de Información</div>
+      <form onsubmit="handleForm(event)">
+        <div class="form-row">
+          <div class="form-g"><label>Nombre completo</label><input type="text" placeholder="Su nombre" required></div>
+          <div class="form-g"><label>Empresa / Family Office</label><input type="text" placeholder="Opcional"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-g"><label>Correo electrónico</label><input type="email" placeholder="correo@empresa.com" required></div>
+          <div class="form-g"><label>WhatsApp / Teléfono</label><input type="tel" placeholder="+57 300 000 0000"></div>
+        </div>
+        <div class="form-g">
+          <label>Perfil de inversión</label>
+          <select>
+            <option value="">Seleccione su perfil...</option>
+            <option>Inversionista individual / Family Office</option>
+            <option>Desarrollador hotelero / Glamping</option>
+            <option>Fondo de inversión / Fondo de impacto</option>
+            <option>Empresa / Corporación</option>
+            <option>Comprador para uso propio</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-g"><label>Mensaje (opcional)</label><textarea placeholder="Cuéntenos sobre sus objetivos de inversión..."></textarea></div>
+        <button type="submit" class="form-sub">Enviar Solicitud Confidencial</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="foot-brand">Fincas Sauzalito<small>Reserva Privada · Parque Natural Barbas Bremen</small></div>
+      <p class="foot-desc">Reserva privada de conservación y ecoturismo de alto valor estratégico. Ubicada en el corazón del corredor ecológico Barbas Bremen, Vereda Yarumal, Corregimiento de Arabia, Pereira, Risaralda, Colombia.</p>
+    </div>
+    <div>
+      <div class="foot-h">Secciones</div>
+      <ul class="foot-ul">
+        <li><a href="#activo">El Activo</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#ubicacion">Ubicación Estratégica</a></li>
+        <li><a href="#usos">Usos Potenciales</a></li>
+        <li><a href="#inversion">Argumentos de Inversión</a></li>
+        <li><a href="#conservacion">Conservación Ambiental</a></li>
+        <li><a href="#activos">Activos Certificados</a></li>
+        <li><a href="#documentacion">Documentación Jurídica</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-h">El Activo</div>
+      <ul class="foot-ul">
+        <li><a href="#">Matrícula 290-XXXXX · 82.300 m²</a></li>
+        <li><a href="#">Matrícula 290-XXXXX · 38.400 m²</a></li>
+        <li><a href="#">3.468 árboles de eucalipto</a></li>
+        <li><a href="#">Avalúo forestal $366.3M COP</a></li>
+        <li><a href="paquete-comercial.html" target="_blank">Dossier Comercial Completo</a></li>
+        <li><a href="#contacto">Contacto Confidencial</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-btm">
+    <span class="foot-copy">© 2025 Fincas Sauzalito · Reserva Privada Barbas Bremen · Pereira, Colombia · Todos los derechos reservados</span>
+    <span class="foot-copy">Precio: $3.980.000.000 COP · Información sujeta a verificación · Confidencial</span>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lb">
+  <button class="lb-close" onclick="closeLB()">✕</button>
+  <button class="lb-prev" onclick="moveLB(-1)">&#8249;</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" onclick="moveLB(1)">&#8250;</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<!-- WHATSAPP -->
+<a class="wa" href="https://wa.me/573000000000?text=Hola,%20estoy%20interesado%20en%20Fincas%20Sauzalito%20-%20Reserva%20Privada%20Barbas%20Bremen." target="_blank" title="WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// LOADER
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('loader').classList.add('out');
+    document.querySelector('.hero').classList.add('go');
+  },2400);
+});
+
+// NAV SCROLL
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('stuck',window.scrollY>60);
+});
+
+// MOBILE MENU
+function openMob(){document.getElementById('mobMenu').classList.add('open')}
+function closeMob(){document.getElementById('mobMenu').classList.remove('open')}
+document.getElementById('mobClose').onclick=closeMob;
+
+// REVEAL ON SCROLL
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>obs.observe(el));
+
+// LIGHTBOX
+const galleryItems=Array.from(document.querySelectorAll('.gi[data-src]'));
+let currentIdx=0;
+function openLB(src,cap,idx){
+  currentIdx=idx;
+  document.getElementById('lb-img').src=src;
+  document.getElementById('lb-cap').textContent=cap||'';
+  document.getElementById('lb').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLB(){
+  document.getElementById('lb').classList.remove('open');
+  document.body.style.overflow='';
+}
+function moveLB(dir){
+  currentIdx=(currentIdx+dir+galleryItems.length)%galleryItems.length;
+  const el=galleryItems[currentIdx];
+  document.getElementById('lb-img').src=el.dataset.src;
+  document.getElementById('lb-cap').textContent=el.dataset.cap||'';
+}
+galleryItems.forEach((el,i)=>{
+  el.addEventListener('click',()=>openLB(el.dataset.src,el.dataset.cap,i));
+});
+document.getElementById('lb').addEventListener('click',function(e){
+  if(e.target===this)closeLB();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')closeLB();
+  if(e.key==='ArrowLeft')moveLB(-1);
+  if(e.key==='ArrowRight')moveLB(1);
+});
+
+// FORM HANDLER
+function handleForm(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.form-sub');
+  btn.textContent='Solicitud Enviada ✓';
+  btn.style.background='var(--fg)';
+  setTimeout(()=>{btn.textContent='Enviar Solicitud Confidencial';btn.style.background='';},4000);
+}
+
+// SMOOTH SCROLL for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
